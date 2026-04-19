@@ -1,0 +1,3954 @@
+{
+  "Llama-3.1-8B-Instruct": {
+    "beginning_midsection": {
+      "idx0": {
+        "matched": {
+          "total": 402,
+          "correct": 238,
+          "accuracy": 0.59204
+        },
+        "na": {
+          "total": 402,
+          "correct": 215,
+          "accuracy": 0.534826
+        },
+        "unmatched_gold1_tailmirror": {
+          "total": 402,
+          "correct": 239,
+          "accuracy": 0.594527
+        },
+        "unmatched_gold2_tailmirror": {
+          "total": 402,
+          "correct": 232,
+          "accuracy": 0.577114
+        },
+        "unmatched_random_tail_seed2042": {
+          "total": 402,
+          "correct": 232,
+          "accuracy": 0.577114
+        }
+      },
+      "idx1": {
+        "matched": {
+          "total": 402,
+          "correct": 239,
+          "accuracy": 0.594527
+        },
+        "na": {
+          "total": 402,
+          "correct": 215,
+          "accuracy": 0.534826
+        },
+        "unmatched_gold1_tailmirror": {
+          "total": 402,
+          "correct": 229,
+          "accuracy": 0.569652
+        },
+        "unmatched_gold2_tailmirror": {
+          "total": 402,
+          "correct": 230,
+          "accuracy": 0.572139
+        },
+        "unmatched_random_tail_seed2043": {
+          "total": 402,
+          "correct": 229,
+          "accuracy": 0.569652
+        }
+      },
+      "idx2": {
+        "matched": {
+          "total": 402,
+          "correct": 235,
+          "accuracy": 0.584577
+        },
+        "na": {
+          "total": 402,
+          "correct": 231,
+          "accuracy": 0.574627
+        },
+        "unmatched_gold1_tailmirror": {
+          "total": 402,
+          "correct": 238,
+          "accuracy": 0.59204
+        },
+        "unmatched_gold2_tailmirror": {
+          "total": 402,
+          "correct": 233,
+          "accuracy": 0.579602
+        },
+        "unmatched_random_tail_seed2044": {
+          "total": 402,
+          "correct": 238,
+          "accuracy": 0.59204
+        }
+      },
+      "idx3": {
+        "matched": {
+          "total": 402,
+          "correct": 238,
+          "accuracy": 0.59204
+        },
+        "na": {
+          "total": 402,
+          "correct": 228,
+          "accuracy": 0.567164
+        },
+        "unmatched_gold1_tailmirror": {
+          "total": 402,
+          "correct": 239,
+          "accuracy": 0.594527
+        },
+        "unmatched_gold2_tailmirror": {
+          "total": 402,
+          "correct": 227,
+          "accuracy": 0.564677
+        },
+        "unmatched_random_tail_seed2045": {
+          "total": 402,
+          "correct": 229,
+          "accuracy": 0.569652
+        }
+      },
+      "idx4": {
+        "matched": {
+          "total": 402,
+          "correct": 235,
+          "accuracy": 0.584577
+        },
+        "na": {
+          "total": 402,
+          "correct": 227,
+          "accuracy": 0.564677
+        },
+        "unmatched_gold1_tailmirror": {
+          "total": 402,
+          "correct": 238,
+          "accuracy": 0.59204
+        },
+        "unmatched_gold2_tailmirror": {
+          "total": 402,
+          "correct": 229,
+          "accuracy": 0.569652
+        },
+        "unmatched_random_tail_seed2046": {
+          "total": 402,
+          "correct": 231,
+          "accuracy": 0.574627
+        }
+      },
+      "idx5": {
+        "matched": {
+          "total": 402,
+          "correct": 242,
+          "accuracy": 0.60199
+        },
+        "na": {
+          "total": 402,
+          "correct": 234,
+          "accuracy": 0.58209
+        },
+        "unmatched_gold1_tailmirror": {
+          "total": 402,
+          "correct": 240,
+          "accuracy": 0.597015
+        },
+        "unmatched_gold2_tailmirror": {
+          "total": 402,
+          "correct": 235,
+          "accuracy": 0.584577
+        },
+        "unmatched_random_tail_seed2047": {
+          "total": 402,
+          "correct": 232,
+          "accuracy": 0.577114
+        }
+      }
+    },
+    "beginning_tail": {
+      "idx0": {
+        "matched": {
+          "total": 402,
+          "correct": 220,
+          "accuracy": 0.547264
+        },
+        "na": {
+          "total": 402,
+          "correct": 216,
+          "accuracy": 0.537313
+        },
+        "unmatched_gold1_midsectionmirror": {
+          "total": 402,
+          "correct": 225,
+          "accuracy": 0.559701
+        },
+        "unmatched_gold2_midsectionmirror": {
+          "total": 402,
+          "correct": 227,
+          "accuracy": 0.564677
+        },
+        "unmatched_random_midsection_seed1042": {
+          "total": 402,
+          "correct": 224,
+          "accuracy": 0.557214
+        }
+      },
+      "idx1": {
+        "matched": {
+          "total": 402,
+          "correct": 231,
+          "accuracy": 0.574627
+        },
+        "na": {
+          "total": 402,
+          "correct": 226,
+          "accuracy": 0.562189
+        },
+        "unmatched_gold1_midsectionmirror": {
+          "total": 402,
+          "correct": 213,
+          "accuracy": 0.529851
+        },
+        "unmatched_gold2_midsectionmirror": {
+          "total": 402,
+          "correct": 224,
+          "accuracy": 0.557214
+        },
+        "unmatched_random_midsection_seed1043": {
+          "total": 402,
+          "correct": 214,
+          "accuracy": 0.532338
+        }
+      },
+      "idx2": {
+        "matched": {
+          "total": 402,
+          "correct": 231,
+          "accuracy": 0.574627
+        },
+        "na": {
+          "total": 402,
+          "correct": 233,
+          "accuracy": 0.579602
+        },
+        "unmatched_gold1_midsectionmirror": {
+          "total": 402,
+          "correct": 239,
+          "accuracy": 0.594527
+        },
+        "unmatched_gold2_midsectionmirror": {
+          "total": 402,
+          "correct": 231,
+          "accuracy": 0.574627
+        },
+        "unmatched_random_midsection_seed1044": {
+          "total": 402,
+          "correct": 238,
+          "accuracy": 0.59204
+        }
+      },
+      "idx3": {
+        "matched": {
+          "total": 402,
+          "correct": 230,
+          "accuracy": 0.572139
+        },
+        "na": {
+          "total": 402,
+          "correct": 216,
+          "accuracy": 0.537313
+        },
+        "unmatched_gold1_midsectionmirror": {
+          "total": 402,
+          "correct": 234,
+          "accuracy": 0.58209
+        },
+        "unmatched_gold2_midsectionmirror": {
+          "total": 402,
+          "correct": 226,
+          "accuracy": 0.562189
+        },
+        "unmatched_random_midsection_seed1045": {
+          "total": 402,
+          "correct": 232,
+          "accuracy": 0.577114
+        }
+      },
+      "idx4": {
+        "matched": {
+          "total": 402,
+          "correct": 235,
+          "accuracy": 0.584577
+        },
+        "na": {
+          "total": 402,
+          "correct": 216,
+          "accuracy": 0.537313
+        },
+        "unmatched_gold1_midsectionmirror": {
+          "total": 402,
+          "correct": 227,
+          "accuracy": 0.564677
+        },
+        "unmatched_gold2_midsectionmirror": {
+          "total": 402,
+          "correct": 225,
+          "accuracy": 0.559701
+        },
+        "unmatched_random_midsection_seed1046": {
+          "total": 402,
+          "correct": 230,
+          "accuracy": 0.572139
+        }
+      },
+      "idx5": {
+        "matched": {
+          "total": 402,
+          "correct": 243,
+          "accuracy": 0.604478
+        },
+        "na": {
+          "total": 402,
+          "correct": 214,
+          "accuracy": 0.532338
+        },
+        "unmatched_gold1_midsectionmirror": {
+          "total": 402,
+          "correct": 250,
+          "accuracy": 0.621891
+        },
+        "unmatched_gold2_midsectionmirror": {
+          "total": 402,
+          "correct": 245,
+          "accuracy": 0.609453
+        },
+        "unmatched_random_midsection_seed1047": {
+          "total": 402,
+          "correct": 240,
+          "accuracy": 0.597015
+        }
+      }
+    },
+    "midsection_tail": {
+      "idx0": {
+        "matched": {
+          "total": 402,
+          "correct": 239,
+          "accuracy": 0.594527
+        },
+        "na": {
+          "total": 402,
+          "correct": 228,
+          "accuracy": 0.567164
+        },
+        "unmatched_gold1_beginningmirror": {
+          "total": 402,
+          "correct": 237,
+          "accuracy": 0.589552
+        },
+        "unmatched_gold2_beginningmirror": {
+          "total": 402,
+          "correct": 225,
+          "accuracy": 0.559701
+        },
+        "unmatched_random_beginning_seed42": {
+          "total": 402,
+          "correct": 242,
+          "accuracy": 0.60199
+        }
+      },
+      "idx1": {
+        "matched": {
+          "total": 402,
+          "correct": 217,
+          "accuracy": 0.539801
+        },
+        "na": {
+          "total": 402,
+          "correct": 224,
+          "accuracy": 0.557214
+        },
+        "unmatched_gold1_beginningmirror": {
+          "total": 402,
+          "correct": 234,
+          "accuracy": 0.58209
+        },
+        "unmatched_gold2_beginningmirror": {
+          "total": 402,
+          "correct": 227,
+          "accuracy": 0.564677
+        },
+        "unmatched_random_beginning_seed43": {
+          "total": 402,
+          "correct": 231,
+          "accuracy": 0.574627
+        }
+      },
+      "idx2": {
+        "matched": {
+          "total": 402,
+          "correct": 231,
+          "accuracy": 0.574627
+        },
+        "na": {
+          "total": 402,
+          "correct": 226,
+          "accuracy": 0.562189
+        },
+        "unmatched_gold1_beginningmirror": {
+          "total": 402,
+          "correct": 221,
+          "accuracy": 0.549751
+        },
+        "unmatched_gold2_beginningmirror": {
+          "total": 402,
+          "correct": 230,
+          "accuracy": 0.572139
+        },
+        "unmatched_random_beginning_seed44": {
+          "total": 402,
+          "correct": 242,
+          "accuracy": 0.60199
+        }
+      },
+      "idx3": {
+        "matched": {
+          "total": 402,
+          "correct": 236,
+          "accuracy": 0.587065
+        },
+        "na": {
+          "total": 402,
+          "correct": 231,
+          "accuracy": 0.574627
+        },
+        "unmatched_gold1_beginningmirror": {
+          "total": 402,
+          "correct": 237,
+          "accuracy": 0.589552
+        },
+        "unmatched_gold2_beginningmirror": {
+          "total": 402,
+          "correct": 233,
+          "accuracy": 0.579602
+        },
+        "unmatched_random_beginning_seed45": {
+          "total": 402,
+          "correct": 243,
+          "accuracy": 0.604478
+        }
+      },
+      "idx4": {
+        "matched": {
+          "total": 402,
+          "correct": 236,
+          "accuracy": 0.587065
+        },
+        "na": {
+          "total": 402,
+          "correct": 223,
+          "accuracy": 0.554726
+        },
+        "unmatched_gold1_beginningmirror": {
+          "total": 402,
+          "correct": 242,
+          "accuracy": 0.60199
+        },
+        "unmatched_gold2_beginningmirror": {
+          "total": 402,
+          "correct": 249,
+          "accuracy": 0.619403
+        },
+        "unmatched_random_beginning_seed46": {
+          "total": 402,
+          "correct": 241,
+          "accuracy": 0.599502
+        }
+      },
+      "idx5": {
+        "matched": {
+          "total": 402,
+          "correct": 244,
+          "accuracy": 0.606965
+        },
+        "na": {
+          "total": 402,
+          "correct": 235,
+          "accuracy": 0.584577
+        },
+        "unmatched_gold1_beginningmirror": {
+          "total": 402,
+          "correct": 244,
+          "accuracy": 0.606965
+        },
+        "unmatched_gold2_beginningmirror": {
+          "total": 402,
+          "correct": 243,
+          "accuracy": 0.604478
+        },
+        "unmatched_random_beginning_seed47": {
+          "total": 402,
+          "correct": 246,
+          "accuracy": 0.61194
+        }
+      }
+    }
+  },
+  "Ministral-8B-Instruct": {
+    "beginning_midsection": {
+      "idx0": {
+        "matched": {
+          "total": 402,
+          "correct": 240,
+          "accuracy": 0.597015
+        },
+        "na": {
+          "total": 402,
+          "correct": 221,
+          "accuracy": 0.549751
+        },
+        "unmatched_gold1_tailmirror": {
+          "total": 402,
+          "correct": 240,
+          "accuracy": 0.597015
+        },
+        "unmatched_gold2_tailmirror": {
+          "total": 402,
+          "correct": 240,
+          "accuracy": 0.597015
+        },
+        "unmatched_random_tail_seed2042": {
+          "total": 402,
+          "correct": 242,
+          "accuracy": 0.60199
+        }
+      },
+      "idx1": {
+        "matched": {
+          "total": 402,
+          "correct": 226,
+          "accuracy": 0.562189
+        },
+        "na": {
+          "total": 402,
+          "correct": 214,
+          "accuracy": 0.532338
+        },
+        "unmatched_gold1_tailmirror": {
+          "total": 402,
+          "correct": 228,
+          "accuracy": 0.567164
+        },
+        "unmatched_gold2_tailmirror": {
+          "total": 402,
+          "correct": 227,
+          "accuracy": 0.564677
+        },
+        "unmatched_random_tail_seed2043": {
+          "total": 402,
+          "correct": 218,
+          "accuracy": 0.542289
+        }
+      },
+      "idx2": {
+        "matched": {
+          "total": 402,
+          "correct": 228,
+          "accuracy": 0.567164
+        },
+        "na": {
+          "total": 402,
+          "correct": 213,
+          "accuracy": 0.529851
+        },
+        "unmatched_gold1_tailmirror": {
+          "total": 402,
+          "correct": 230,
+          "accuracy": 0.572139
+        },
+        "unmatched_gold2_tailmirror": {
+          "total": 402,
+          "correct": 226,
+          "accuracy": 0.562189
+        },
+        "unmatched_random_tail_seed2044": {
+          "total": 402,
+          "correct": 235,
+          "accuracy": 0.584577
+        }
+      },
+      "idx3": {
+        "matched": {
+          "total": 402,
+          "correct": 228,
+          "accuracy": 0.567164
+        },
+        "na": {
+          "total": 402,
+          "correct": 211,
+          "accuracy": 0.524876
+        },
+        "unmatched_gold1_tailmirror": {
+          "total": 402,
+          "correct": 235,
+          "accuracy": 0.584577
+        },
+        "unmatched_gold2_tailmirror": {
+          "total": 402,
+          "correct": 227,
+          "accuracy": 0.564677
+        },
+        "unmatched_random_tail_seed2045": {
+          "total": 402,
+          "correct": 224,
+          "accuracy": 0.557214
+        }
+      },
+      "idx4": {
+        "matched": {
+          "total": 402,
+          "correct": 224,
+          "accuracy": 0.557214
+        },
+        "na": {
+          "total": 402,
+          "correct": 210,
+          "accuracy": 0.522388
+        },
+        "unmatched_gold1_tailmirror": {
+          "total": 402,
+          "correct": 231,
+          "accuracy": 0.574627
+        },
+        "unmatched_gold2_tailmirror": {
+          "total": 402,
+          "correct": 228,
+          "accuracy": 0.567164
+        },
+        "unmatched_random_tail_seed2046": {
+          "total": 402,
+          "correct": 221,
+          "accuracy": 0.549751
+        }
+      },
+      "idx5": {
+        "matched": {
+          "total": 402,
+          "correct": 239,
+          "accuracy": 0.594527
+        },
+        "na": {
+          "total": 402,
+          "correct": 221,
+          "accuracy": 0.549751
+        },
+        "unmatched_gold1_tailmirror": {
+          "total": 402,
+          "correct": 237,
+          "accuracy": 0.589552
+        },
+        "unmatched_gold2_tailmirror": {
+          "total": 402,
+          "correct": 232,
+          "accuracy": 0.577114
+        },
+        "unmatched_random_tail_seed2047": {
+          "total": 402,
+          "correct": 237,
+          "accuracy": 0.589552
+        }
+      }
+    },
+    "beginning_tail": {
+      "idx0": {
+        "matched": {
+          "total": 402,
+          "correct": 230,
+          "accuracy": 0.572139
+        },
+        "na": {
+          "total": 402,
+          "correct": 205,
+          "accuracy": 0.50995
+        },
+        "unmatched_gold1_midsectionmirror": {
+          "total": 402,
+          "correct": 237,
+          "accuracy": 0.589552
+        },
+        "unmatched_gold2_midsectionmirror": {
+          "total": 402,
+          "correct": 228,
+          "accuracy": 0.567164
+        },
+        "unmatched_random_midsection_seed1042": {
+          "total": 402,
+          "correct": 226,
+          "accuracy": 0.562189
+        }
+      },
+      "idx1": {
+        "matched": {
+          "total": 402,
+          "correct": 229,
+          "accuracy": 0.569652
+        },
+        "na": {
+          "total": 402,
+          "correct": 213,
+          "accuracy": 0.529851
+        },
+        "unmatched_gold1_midsectionmirror": {
+          "total": 402,
+          "correct": 229,
+          "accuracy": 0.569652
+        },
+        "unmatched_gold2_midsectionmirror": {
+          "total": 402,
+          "correct": 227,
+          "accuracy": 0.564677
+        },
+        "unmatched_random_midsection_seed1043": {
+          "total": 402,
+          "correct": 232,
+          "accuracy": 0.577114
+        }
+      },
+      "idx2": {
+        "matched": {
+          "total": 402,
+          "correct": 229,
+          "accuracy": 0.569652
+        },
+        "na": {
+          "total": 402,
+          "correct": 219,
+          "accuracy": 0.544776
+        },
+        "unmatched_gold1_midsectionmirror": {
+          "total": 402,
+          "correct": 228,
+          "accuracy": 0.567164
+        },
+        "unmatched_gold2_midsectionmirror": {
+          "total": 402,
+          "correct": 230,
+          "accuracy": 0.572139
+        },
+        "unmatched_random_midsection_seed1044": {
+          "total": 402,
+          "correct": 227,
+          "accuracy": 0.564677
+        }
+      },
+      "idx3": {
+        "matched": {
+          "total": 402,
+          "correct": 223,
+          "accuracy": 0.554726
+        },
+        "na": {
+          "total": 402,
+          "correct": 207,
+          "accuracy": 0.514925
+        },
+        "unmatched_gold1_midsectionmirror": {
+          "total": 402,
+          "correct": 230,
+          "accuracy": 0.572139
+        },
+        "unmatched_gold2_midsectionmirror": {
+          "total": 402,
+          "correct": 227,
+          "accuracy": 0.564677
+        },
+        "unmatched_random_midsection_seed1045": {
+          "total": 402,
+          "correct": 228,
+          "accuracy": 0.567164
+        }
+      },
+      "idx4": {
+        "matched": {
+          "total": 402,
+          "correct": 222,
+          "accuracy": 0.552239
+        },
+        "na": {
+          "total": 402,
+          "correct": 215,
+          "accuracy": 0.534826
+        },
+        "unmatched_gold1_midsectionmirror": {
+          "total": 402,
+          "correct": 233,
+          "accuracy": 0.579602
+        },
+        "unmatched_gold2_midsectionmirror": {
+          "total": 402,
+          "correct": 222,
+          "accuracy": 0.552239
+        },
+        "unmatched_random_midsection_seed1046": {
+          "total": 402,
+          "correct": 223,
+          "accuracy": 0.554726
+        }
+      },
+      "idx5": {
+        "matched": {
+          "total": 402,
+          "correct": 235,
+          "accuracy": 0.584577
+        },
+        "na": {
+          "total": 402,
+          "correct": 218,
+          "accuracy": 0.542289
+        },
+        "unmatched_gold1_midsectionmirror": {
+          "total": 402,
+          "correct": 240,
+          "accuracy": 0.597015
+        },
+        "unmatched_gold2_midsectionmirror": {
+          "total": 402,
+          "correct": 239,
+          "accuracy": 0.594527
+        },
+        "unmatched_random_midsection_seed1047": {
+          "total": 402,
+          "correct": 236,
+          "accuracy": 0.587065
+        }
+      }
+    },
+    "midsection_tail": {
+      "idx0": {
+        "matched": {
+          "total": 402,
+          "correct": 237,
+          "accuracy": 0.589552
+        },
+        "na": {
+          "total": 402,
+          "correct": 229,
+          "accuracy": 0.569652
+        },
+        "unmatched_gold1_beginningmirror": {
+          "total": 402,
+          "correct": 236,
+          "accuracy": 0.587065
+        },
+        "unmatched_gold2_beginningmirror": {
+          "total": 402,
+          "correct": 226,
+          "accuracy": 0.562189
+        },
+        "unmatched_random_beginning_seed42": {
+          "total": 402,
+          "correct": 234,
+          "accuracy": 0.58209
+        }
+      },
+      "idx1": {
+        "matched": {
+          "total": 402,
+          "correct": 227,
+          "accuracy": 0.564677
+        },
+        "na": {
+          "total": 402,
+          "correct": 218,
+          "accuracy": 0.542289
+        },
+        "unmatched_gold1_beginningmirror": {
+          "total": 402,
+          "correct": 233,
+          "accuracy": 0.579602
+        },
+        "unmatched_gold2_beginningmirror": {
+          "total": 402,
+          "correct": 233,
+          "accuracy": 0.579602
+        },
+        "unmatched_random_beginning_seed43": {
+          "total": 402,
+          "correct": 227,
+          "accuracy": 0.564677
+        }
+      },
+      "idx2": {
+        "matched": {
+          "total": 402,
+          "correct": 228,
+          "accuracy": 0.567164
+        },
+        "na": {
+          "total": 402,
+          "correct": 226,
+          "accuracy": 0.562189
+        },
+        "unmatched_gold1_beginningmirror": {
+          "total": 402,
+          "correct": 229,
+          "accuracy": 0.569652
+        },
+        "unmatched_gold2_beginningmirror": {
+          "total": 402,
+          "correct": 225,
+          "accuracy": 0.559701
+        },
+        "unmatched_random_beginning_seed44": {
+          "total": 402,
+          "correct": 234,
+          "accuracy": 0.58209
+        }
+      },
+      "idx3": {
+        "matched": {
+          "total": 402,
+          "correct": 234,
+          "accuracy": 0.58209
+        },
+        "na": {
+          "total": 402,
+          "correct": 220,
+          "accuracy": 0.547264
+        },
+        "unmatched_gold1_beginningmirror": {
+          "total": 402,
+          "correct": 235,
+          "accuracy": 0.584577
+        },
+        "unmatched_gold2_beginningmirror": {
+          "total": 402,
+          "correct": 237,
+          "accuracy": 0.589552
+        },
+        "unmatched_random_beginning_seed45": {
+          "total": 402,
+          "correct": 239,
+          "accuracy": 0.594527
+        }
+      },
+      "idx4": {
+        "matched": {
+          "total": 402,
+          "correct": 238,
+          "accuracy": 0.59204
+        },
+        "na": {
+          "total": 402,
+          "correct": 216,
+          "accuracy": 0.537313
+        },
+        "unmatched_gold1_beginningmirror": {
+          "total": 402,
+          "correct": 236,
+          "accuracy": 0.587065
+        },
+        "unmatched_gold2_beginningmirror": {
+          "total": 402,
+          "correct": 225,
+          "accuracy": 0.559701
+        },
+        "unmatched_random_beginning_seed46": {
+          "total": 402,
+          "correct": 234,
+          "accuracy": 0.58209
+        }
+      },
+      "idx5": {
+        "matched": {
+          "total": 402,
+          "correct": 240,
+          "accuracy": 0.597015
+        },
+        "na": {
+          "total": 402,
+          "correct": 220,
+          "accuracy": 0.547264
+        },
+        "unmatched_gold1_beginningmirror": {
+          "total": 402,
+          "correct": 243,
+          "accuracy": 0.604478
+        },
+        "unmatched_gold2_beginningmirror": {
+          "total": 402,
+          "correct": 238,
+          "accuracy": 0.59204
+        },
+        "unmatched_random_beginning_seed47": {
+          "total": 402,
+          "correct": 230,
+          "accuracy": 0.572139
+        }
+      }
+    }
+  },
+  "Qwen2.5-14B-Instruct": {
+    "beginning_midsection": {
+      "idx0": {
+        "matched": {
+          "total": 402,
+          "correct": 274,
+          "accuracy": 0.681592
+        },
+        "na": {
+          "total": 402,
+          "correct": 259,
+          "accuracy": 0.644279
+        },
+        "unmatched_gold1_tailmirror": {
+          "total": 402,
+          "correct": 265,
+          "accuracy": 0.659204
+        },
+        "unmatched_gold2_tailmirror": {
+          "total": 402,
+          "correct": 259,
+          "accuracy": 0.644279
+        },
+        "unmatched_random_tail_seed2042": {
+          "total": 402,
+          "correct": 264,
+          "accuracy": 0.656716
+        }
+      },
+      "idx1": {
+        "matched": {
+          "total": 402,
+          "correct": 271,
+          "accuracy": 0.674129
+        },
+        "na": {
+          "total": 402,
+          "correct": 254,
+          "accuracy": 0.631841
+        },
+        "unmatched_gold1_tailmirror": {
+          "total": 402,
+          "correct": 264,
+          "accuracy": 0.656716
+        },
+        "unmatched_gold2_tailmirror": {
+          "total": 402,
+          "correct": 257,
+          "accuracy": 0.639303
+        },
+        "unmatched_random_tail_seed2043": {
+          "total": 402,
+          "correct": 259,
+          "accuracy": 0.644279
+        }
+      },
+      "idx2": {
+        "matched": {
+          "total": 402,
+          "correct": 259,
+          "accuracy": 0.644279
+        },
+        "na": {
+          "total": 402,
+          "correct": 253,
+          "accuracy": 0.629353
+        },
+        "unmatched_gold1_tailmirror": {
+          "total": 402,
+          "correct": 268,
+          "accuracy": 0.666667
+        },
+        "unmatched_gold2_tailmirror": {
+          "total": 402,
+          "correct": 249,
+          "accuracy": 0.619403
+        },
+        "unmatched_random_tail_seed2044": {
+          "total": 402,
+          "correct": 247,
+          "accuracy": 0.614428
+        }
+      },
+      "idx3": {
+        "matched": {
+          "total": 402,
+          "correct": 251,
+          "accuracy": 0.624378
+        },
+        "na": {
+          "total": 402,
+          "correct": 249,
+          "accuracy": 0.619403
+        },
+        "unmatched_gold1_tailmirror": {
+          "total": 402,
+          "correct": 255,
+          "accuracy": 0.634328
+        },
+        "unmatched_gold2_tailmirror": {
+          "total": 402,
+          "correct": 238,
+          "accuracy": 0.59204
+        },
+        "unmatched_random_tail_seed2045": {
+          "total": 402,
+          "correct": 254,
+          "accuracy": 0.631841
+        }
+      },
+      "idx4": {
+        "matched": {
+          "total": 402,
+          "correct": 258,
+          "accuracy": 0.641791
+        },
+        "na": {
+          "total": 402,
+          "correct": 261,
+          "accuracy": 0.649254
+        },
+        "unmatched_gold1_tailmirror": {
+          "total": 402,
+          "correct": 250,
+          "accuracy": 0.621891
+        },
+        "unmatched_gold2_tailmirror": {
+          "total": 402,
+          "correct": 253,
+          "accuracy": 0.629353
+        },
+        "unmatched_random_tail_seed2046": {
+          "total": 402,
+          "correct": 253,
+          "accuracy": 0.629353
+        }
+      },
+      "idx5": {
+        "matched": {
+          "total": 402,
+          "correct": 260,
+          "accuracy": 0.646766
+        },
+        "na": {
+          "total": 402,
+          "correct": 254,
+          "accuracy": 0.631841
+        },
+        "unmatched_gold1_tailmirror": {
+          "total": 402,
+          "correct": 268,
+          "accuracy": 0.666667
+        },
+        "unmatched_gold2_tailmirror": {
+          "total": 402,
+          "correct": 259,
+          "accuracy": 0.644279
+        },
+        "unmatched_random_tail_seed2047": {
+          "total": 402,
+          "correct": 257,
+          "accuracy": 0.639303
+        }
+      }
+    },
+    "beginning_tail": {
+      "idx0": {
+        "matched": {
+          "total": 402,
+          "correct": 257,
+          "accuracy": 0.639303
+        },
+        "na": {
+          "total": 402,
+          "correct": 243,
+          "accuracy": 0.604478
+        },
+        "unmatched_gold1_midsectionmirror": {
+          "total": 402,
+          "correct": 248,
+          "accuracy": 0.616915
+        },
+        "unmatched_gold2_midsectionmirror": {
+          "total": 402,
+          "correct": 250,
+          "accuracy": 0.621891
+        },
+        "unmatched_random_midsection_seed1042": {
+          "total": 402,
+          "correct": 247,
+          "accuracy": 0.614428
+        }
+      },
+      "idx1": {
+        "matched": {
+          "total": 402,
+          "correct": 247,
+          "accuracy": 0.614428
+        },
+        "na": {
+          "total": 402,
+          "correct": 241,
+          "accuracy": 0.599502
+        },
+        "unmatched_gold1_midsectionmirror": {
+          "total": 402,
+          "correct": 257,
+          "accuracy": 0.639303
+        },
+        "unmatched_gold2_midsectionmirror": {
+          "total": 402,
+          "correct": 252,
+          "accuracy": 0.626866
+        },
+        "unmatched_random_midsection_seed1043": {
+          "total": 402,
+          "correct": 238,
+          "accuracy": 0.59204
+        }
+      },
+      "idx2": {
+        "matched": {
+          "total": 402,
+          "correct": 254,
+          "accuracy": 0.631841
+        },
+        "na": {
+          "total": 402,
+          "correct": 247,
+          "accuracy": 0.614428
+        },
+        "unmatched_gold1_midsectionmirror": {
+          "total": 402,
+          "correct": 258,
+          "accuracy": 0.641791
+        },
+        "unmatched_gold2_midsectionmirror": {
+          "total": 402,
+          "correct": 247,
+          "accuracy": 0.614428
+        },
+        "unmatched_random_midsection_seed1044": {
+          "total": 402,
+          "correct": 259,
+          "accuracy": 0.644279
+        }
+      },
+      "idx3": {
+        "matched": {
+          "total": 402,
+          "correct": 256,
+          "accuracy": 0.636816
+        },
+        "na": {
+          "total": 402,
+          "correct": 254,
+          "accuracy": 0.631841
+        },
+        "unmatched_gold1_midsectionmirror": {
+          "total": 402,
+          "correct": 255,
+          "accuracy": 0.634328
+        },
+        "unmatched_gold2_midsectionmirror": {
+          "total": 402,
+          "correct": 246,
+          "accuracy": 0.61194
+        },
+        "unmatched_random_midsection_seed1045": {
+          "total": 402,
+          "correct": 259,
+          "accuracy": 0.644279
+        }
+      },
+      "idx4": {
+        "matched": {
+          "total": 402,
+          "correct": 260,
+          "accuracy": 0.646766
+        },
+        "na": {
+          "total": 402,
+          "correct": 240,
+          "accuracy": 0.597015
+        },
+        "unmatched_gold1_midsectionmirror": {
+          "total": 402,
+          "correct": 261,
+          "accuracy": 0.649254
+        },
+        "unmatched_gold2_midsectionmirror": {
+          "total": 402,
+          "correct": 251,
+          "accuracy": 0.624378
+        },
+        "unmatched_random_midsection_seed1046": {
+          "total": 402,
+          "correct": 254,
+          "accuracy": 0.631841
+        }
+      },
+      "idx5": {
+        "matched": {
+          "total": 402,
+          "correct": 269,
+          "accuracy": 0.669154
+        },
+        "na": {
+          "total": 402,
+          "correct": 252,
+          "accuracy": 0.626866
+        },
+        "unmatched_gold1_midsectionmirror": {
+          "total": 402,
+          "correct": 266,
+          "accuracy": 0.661692
+        },
+        "unmatched_gold2_midsectionmirror": {
+          "total": 402,
+          "correct": 255,
+          "accuracy": 0.634328
+        },
+        "unmatched_random_midsection_seed1047": {
+          "total": 402,
+          "correct": 268,
+          "accuracy": 0.666667
+        }
+      }
+    },
+    "midsection_tail": {
+      "idx0": {
+        "matched": {
+          "total": 402,
+          "correct": 272,
+          "accuracy": 0.676617
+        },
+        "na": {
+          "total": 402,
+          "correct": 249,
+          "accuracy": 0.619403
+        },
+        "unmatched_gold1_beginningmirror": {
+          "total": 402,
+          "correct": 268,
+          "accuracy": 0.666667
+        },
+        "unmatched_gold2_beginningmirror": {
+          "total": 402,
+          "correct": 257,
+          "accuracy": 0.639303
+        },
+        "unmatched_random_beginning_seed42": {
+          "total": 402,
+          "correct": 267,
+          "accuracy": 0.664179
+        }
+      },
+      "idx1": {
+        "matched": {
+          "total": 402,
+          "correct": 260,
+          "accuracy": 0.646766
+        },
+        "na": {
+          "total": 402,
+          "correct": 254,
+          "accuracy": 0.631841
+        },
+        "unmatched_gold1_beginningmirror": {
+          "total": 402,
+          "correct": 257,
+          "accuracy": 0.639303
+        },
+        "unmatched_gold2_beginningmirror": {
+          "total": 402,
+          "correct": 257,
+          "accuracy": 0.639303
+        },
+        "unmatched_random_beginning_seed43": {
+          "total": 402,
+          "correct": 247,
+          "accuracy": 0.614428
+        }
+      },
+      "idx2": {
+        "matched": {
+          "total": 402,
+          "correct": 250,
+          "accuracy": 0.621891
+        },
+        "na": {
+          "total": 402,
+          "correct": 252,
+          "accuracy": 0.626866
+        },
+        "unmatched_gold1_beginningmirror": {
+          "total": 402,
+          "correct": 255,
+          "accuracy": 0.634328
+        },
+        "unmatched_gold2_beginningmirror": {
+          "total": 402,
+          "correct": 258,
+          "accuracy": 0.641791
+        },
+        "unmatched_random_beginning_seed44": {
+          "total": 402,
+          "correct": 255,
+          "accuracy": 0.634328
+        }
+      },
+      "idx3": {
+        "matched": {
+          "total": 402,
+          "correct": 243,
+          "accuracy": 0.604478
+        },
+        "na": {
+          "total": 402,
+          "correct": 246,
+          "accuracy": 0.61194
+        },
+        "unmatched_gold1_beginningmirror": {
+          "total": 402,
+          "correct": 244,
+          "accuracy": 0.606965
+        },
+        "unmatched_gold2_beginningmirror": {
+          "total": 402,
+          "correct": 248,
+          "accuracy": 0.616915
+        },
+        "unmatched_random_beginning_seed45": {
+          "total": 402,
+          "correct": 257,
+          "accuracy": 0.639303
+        }
+      },
+      "idx4": {
+        "matched": {
+          "total": 402,
+          "correct": 252,
+          "accuracy": 0.626866
+        },
+        "na": {
+          "total": 402,
+          "correct": 256,
+          "accuracy": 0.636816
+        },
+        "unmatched_gold1_beginningmirror": {
+          "total": 402,
+          "correct": 256,
+          "accuracy": 0.636816
+        },
+        "unmatched_gold2_beginningmirror": {
+          "total": 402,
+          "correct": 255,
+          "accuracy": 0.634328
+        },
+        "unmatched_random_beginning_seed46": {
+          "total": 402,
+          "correct": 256,
+          "accuracy": 0.636816
+        }
+      },
+      "idx5": {
+        "matched": {
+          "total": 402,
+          "correct": 256,
+          "accuracy": 0.636816
+        },
+        "na": {
+          "total": 402,
+          "correct": 242,
+          "accuracy": 0.60199
+        },
+        "unmatched_gold1_beginningmirror": {
+          "total": 402,
+          "correct": 263,
+          "accuracy": 0.654229
+        },
+        "unmatched_gold2_beginningmirror": {
+          "total": 402,
+          "correct": 261,
+          "accuracy": 0.649254
+        },
+        "unmatched_random_beginning_seed47": {
+          "total": 402,
+          "correct": 265,
+          "accuracy": 0.659204
+        }
+      }
+    }
+  },
+  "Qwen2.5-7B-Instruct": {
+    "beginning_midsection": {
+      "idx0": {
+        "matched": {
+          "total": 402,
+          "correct": 211,
+          "accuracy": 0.524876
+        },
+        "na": {
+          "total": 402,
+          "correct": 196,
+          "accuracy": 0.487562
+        },
+        "unmatched_gold1_tailmirror": {
+          "total": 402,
+          "correct": 210,
+          "accuracy": 0.522388
+        },
+        "unmatched_gold2_tailmirror": {
+          "total": 402,
+          "correct": 194,
+          "accuracy": 0.482587
+        },
+        "unmatched_random_tail_seed2042": {
+          "total": 402,
+          "correct": 206,
+          "accuracy": 0.512438
+        }
+      },
+      "idx1": {
+        "matched": {
+          "total": 402,
+          "correct": 212,
+          "accuracy": 0.527363
+        },
+        "na": {
+          "total": 402,
+          "correct": 193,
+          "accuracy": 0.4801
+        },
+        "unmatched_gold1_tailmirror": {
+          "total": 402,
+          "correct": 220,
+          "accuracy": 0.547264
+        },
+        "unmatched_gold2_tailmirror": {
+          "total": 402,
+          "correct": 200,
+          "accuracy": 0.497512
+        },
+        "unmatched_random_tail_seed2043": {
+          "total": 402,
+          "correct": 202,
+          "accuracy": 0.502488
+        }
+      },
+      "idx2": {
+        "matched": {
+          "total": 402,
+          "correct": 204,
+          "accuracy": 0.507463
+        },
+        "na": {
+          "total": 402,
+          "correct": 198,
+          "accuracy": 0.492537
+        },
+        "unmatched_gold1_tailmirror": {
+          "total": 402,
+          "correct": 202,
+          "accuracy": 0.502488
+        },
+        "unmatched_gold2_tailmirror": {
+          "total": 402,
+          "correct": 194,
+          "accuracy": 0.482587
+        },
+        "unmatched_random_tail_seed2044": {
+          "total": 402,
+          "correct": 202,
+          "accuracy": 0.502488
+        }
+      },
+      "idx3": {
+        "matched": {
+          "total": 402,
+          "correct": 206,
+          "accuracy": 0.512438
+        },
+        "na": {
+          "total": 402,
+          "correct": 193,
+          "accuracy": 0.4801
+        },
+        "unmatched_gold1_tailmirror": {
+          "total": 402,
+          "correct": 200,
+          "accuracy": 0.497512
+        },
+        "unmatched_gold2_tailmirror": {
+          "total": 402,
+          "correct": 194,
+          "accuracy": 0.482587
+        },
+        "unmatched_random_tail_seed2045": {
+          "total": 402,
+          "correct": 204,
+          "accuracy": 0.507463
+        }
+      },
+      "idx4": {
+        "matched": {
+          "total": 402,
+          "correct": 215,
+          "accuracy": 0.534826
+        },
+        "na": {
+          "total": 402,
+          "correct": 196,
+          "accuracy": 0.487562
+        },
+        "unmatched_gold1_tailmirror": {
+          "total": 402,
+          "correct": 204,
+          "accuracy": 0.507463
+        },
+        "unmatched_gold2_tailmirror": {
+          "total": 402,
+          "correct": 202,
+          "accuracy": 0.502488
+        },
+        "unmatched_random_tail_seed2046": {
+          "total": 402,
+          "correct": 200,
+          "accuracy": 0.497512
+        }
+      },
+      "idx5": {
+        "matched": {
+          "total": 402,
+          "correct": 216,
+          "accuracy": 0.537313
+        },
+        "na": {
+          "total": 402,
+          "correct": 198,
+          "accuracy": 0.492537
+        },
+        "unmatched_gold1_tailmirror": {
+          "total": 402,
+          "correct": 199,
+          "accuracy": 0.495025
+        },
+        "unmatched_gold2_tailmirror": {
+          "total": 402,
+          "correct": 199,
+          "accuracy": 0.495025
+        },
+        "unmatched_random_tail_seed2047": {
+          "total": 402,
+          "correct": 201,
+          "accuracy": 0.5
+        }
+      }
+    },
+    "beginning_tail": {
+      "idx0": {
+        "matched": {
+          "total": 402,
+          "correct": 208,
+          "accuracy": 0.517413
+        },
+        "na": {
+          "total": 402,
+          "correct": 183,
+          "accuracy": 0.455224
+        },
+        "unmatched_gold1_midsectionmirror": {
+          "total": 402,
+          "correct": 218,
+          "accuracy": 0.542289
+        },
+        "unmatched_gold2_midsectionmirror": {
+          "total": 402,
+          "correct": 207,
+          "accuracy": 0.514925
+        },
+        "unmatched_random_midsection_seed1042": {
+          "total": 402,
+          "correct": 197,
+          "accuracy": 0.49005
+        }
+      },
+      "idx1": {
+        "matched": {
+          "total": 402,
+          "correct": 224,
+          "accuracy": 0.557214
+        },
+        "na": {
+          "total": 402,
+          "correct": 201,
+          "accuracy": 0.5
+        },
+        "unmatched_gold1_midsectionmirror": {
+          "total": 402,
+          "correct": 210,
+          "accuracy": 0.522388
+        },
+        "unmatched_gold2_midsectionmirror": {
+          "total": 402,
+          "correct": 209,
+          "accuracy": 0.5199
+        },
+        "unmatched_random_midsection_seed1043": {
+          "total": 402,
+          "correct": 202,
+          "accuracy": 0.502488
+        }
+      },
+      "idx2": {
+        "matched": {
+          "total": 402,
+          "correct": 217,
+          "accuracy": 0.539801
+        },
+        "na": {
+          "total": 402,
+          "correct": 201,
+          "accuracy": 0.5
+        },
+        "unmatched_gold1_midsectionmirror": {
+          "total": 402,
+          "correct": 210,
+          "accuracy": 0.522388
+        },
+        "unmatched_gold2_midsectionmirror": {
+          "total": 402,
+          "correct": 200,
+          "accuracy": 0.497512
+        },
+        "unmatched_random_midsection_seed1044": {
+          "total": 402,
+          "correct": 213,
+          "accuracy": 0.529851
+        }
+      },
+      "idx3": {
+        "matched": {
+          "total": 402,
+          "correct": 207,
+          "accuracy": 0.514925
+        },
+        "na": {
+          "total": 402,
+          "correct": 200,
+          "accuracy": 0.497512
+        },
+        "unmatched_gold1_midsectionmirror": {
+          "total": 402,
+          "correct": 203,
+          "accuracy": 0.504975
+        },
+        "unmatched_gold2_midsectionmirror": {
+          "total": 402,
+          "correct": 197,
+          "accuracy": 0.49005
+        },
+        "unmatched_random_midsection_seed1045": {
+          "total": 402,
+          "correct": 203,
+          "accuracy": 0.504975
+        }
+      },
+      "idx4": {
+        "matched": {
+          "total": 402,
+          "correct": 222,
+          "accuracy": 0.552239
+        },
+        "na": {
+          "total": 402,
+          "correct": 205,
+          "accuracy": 0.50995
+        },
+        "unmatched_gold1_midsectionmirror": {
+          "total": 402,
+          "correct": 204,
+          "accuracy": 0.507463
+        },
+        "unmatched_gold2_midsectionmirror": {
+          "total": 402,
+          "correct": 213,
+          "accuracy": 0.529851
+        },
+        "unmatched_random_midsection_seed1046": {
+          "total": 402,
+          "correct": 216,
+          "accuracy": 0.537313
+        }
+      },
+      "idx5": {
+        "matched": {
+          "total": 402,
+          "correct": 218,
+          "accuracy": 0.542289
+        },
+        "na": {
+          "total": 402,
+          "correct": 209,
+          "accuracy": 0.5199
+        },
+        "unmatched_gold1_midsectionmirror": {
+          "total": 402,
+          "correct": 216,
+          "accuracy": 0.537313
+        },
+        "unmatched_gold2_midsectionmirror": {
+          "total": 402,
+          "correct": 214,
+          "accuracy": 0.532338
+        },
+        "unmatched_random_midsection_seed1047": {
+          "total": 402,
+          "correct": 210,
+          "accuracy": 0.522388
+        }
+      }
+    },
+    "midsection_tail": {
+      "idx0": {
+        "matched": {
+          "total": 402,
+          "correct": 207,
+          "accuracy": 0.514925
+        },
+        "na": {
+          "total": 402,
+          "correct": 200,
+          "accuracy": 0.497512
+        },
+        "unmatched_gold1_beginningmirror": {
+          "total": 402,
+          "correct": 197,
+          "accuracy": 0.49005
+        },
+        "unmatched_gold2_beginningmirror": {
+          "total": 402,
+          "correct": 202,
+          "accuracy": 0.502488
+        },
+        "unmatched_random_beginning_seed42": {
+          "total": 402,
+          "correct": 199,
+          "accuracy": 0.495025
+        }
+      },
+      "idx1": {
+        "matched": {
+          "total": 402,
+          "correct": 205,
+          "accuracy": 0.50995
+        },
+        "na": {
+          "total": 402,
+          "correct": 194,
+          "accuracy": 0.482587
+        },
+        "unmatched_gold1_beginningmirror": {
+          "total": 402,
+          "correct": 202,
+          "accuracy": 0.502488
+        },
+        "unmatched_gold2_beginningmirror": {
+          "total": 402,
+          "correct": 203,
+          "accuracy": 0.504975
+        },
+        "unmatched_random_beginning_seed43": {
+          "total": 402,
+          "correct": 200,
+          "accuracy": 0.497512
+        }
+      },
+      "idx2": {
+        "matched": {
+          "total": 402,
+          "correct": 200,
+          "accuracy": 0.497512
+        },
+        "na": {
+          "total": 402,
+          "correct": 195,
+          "accuracy": 0.485075
+        },
+        "unmatched_gold1_beginningmirror": {
+          "total": 402,
+          "correct": 201,
+          "accuracy": 0.5
+        },
+        "unmatched_gold2_beginningmirror": {
+          "total": 402,
+          "correct": 213,
+          "accuracy": 0.529851
+        },
+        "unmatched_random_beginning_seed44": {
+          "total": 402,
+          "correct": 203,
+          "accuracy": 0.504975
+        }
+      },
+      "idx3": {
+        "matched": {
+          "total": 402,
+          "correct": 209,
+          "accuracy": 0.5199
+        },
+        "na": {
+          "total": 402,
+          "correct": 194,
+          "accuracy": 0.482587
+        },
+        "unmatched_gold1_beginningmirror": {
+          "total": 402,
+          "correct": 207,
+          "accuracy": 0.514925
+        },
+        "unmatched_gold2_beginningmirror": {
+          "total": 402,
+          "correct": 194,
+          "accuracy": 0.482587
+        },
+        "unmatched_random_beginning_seed45": {
+          "total": 402,
+          "correct": 200,
+          "accuracy": 0.497512
+        }
+      },
+      "idx4": {
+        "matched": {
+          "total": 402,
+          "correct": 208,
+          "accuracy": 0.517413
+        },
+        "na": {
+          "total": 402,
+          "correct": 202,
+          "accuracy": 0.502488
+        },
+        "unmatched_gold1_beginningmirror": {
+          "total": 402,
+          "correct": 219,
+          "accuracy": 0.544776
+        },
+        "unmatched_gold2_beginningmirror": {
+          "total": 402,
+          "correct": 207,
+          "accuracy": 0.514925
+        },
+        "unmatched_random_beginning_seed46": {
+          "total": 402,
+          "correct": 207,
+          "accuracy": 0.514925
+        }
+      },
+      "idx5": {
+        "matched": {
+          "total": 402,
+          "correct": 231,
+          "accuracy": 0.574627
+        },
+        "na": {
+          "total": 402,
+          "correct": 222,
+          "accuracy": 0.552239
+        },
+        "unmatched_gold1_beginningmirror": {
+          "total": 402,
+          "correct": 223,
+          "accuracy": 0.554726
+        },
+        "unmatched_gold2_beginningmirror": {
+          "total": 402,
+          "correct": 220,
+          "accuracy": 0.547264
+        },
+        "unmatched_random_beginning_seed47": {
+          "total": 402,
+          "correct": 225,
+          "accuracy": 0.559701
+        }
+      }
+    }
+  },
+  "Qwen3-4B-Instruct": {
+    "beginning_midsection": {
+      "idx0": {
+        "matched": {
+          "total": 402,
+          "correct": 232,
+          "accuracy": 0.577114
+        },
+        "na": {
+          "total": 402,
+          "correct": 235,
+          "accuracy": 0.584577
+        },
+        "unmatched_gold1_tailmirror": {
+          "total": 402,
+          "correct": 235,
+          "accuracy": 0.584577
+        },
+        "unmatched_gold2_tailmirror": {
+          "total": 402,
+          "correct": 246,
+          "accuracy": 0.61194
+        },
+        "unmatched_random_tail_seed2042": {
+          "total": 402,
+          "correct": 234,
+          "accuracy": 0.58209
+        }
+      },
+      "idx1": {
+        "matched": {
+          "total": 402,
+          "correct": 239,
+          "accuracy": 0.594527
+        },
+        "na": {
+          "total": 402,
+          "correct": 233,
+          "accuracy": 0.579602
+        },
+        "unmatched_gold1_tailmirror": {
+          "total": 402,
+          "correct": 241,
+          "accuracy": 0.599502
+        },
+        "unmatched_gold2_tailmirror": {
+          "total": 402,
+          "correct": 240,
+          "accuracy": 0.597015
+        },
+        "unmatched_random_tail_seed2043": {
+          "total": 402,
+          "correct": 242,
+          "accuracy": 0.60199
+        }
+      },
+      "idx2": {
+        "matched": {
+          "total": 402,
+          "correct": 245,
+          "accuracy": 0.609453
+        },
+        "na": {
+          "total": 402,
+          "correct": 230,
+          "accuracy": 0.572139
+        },
+        "unmatched_gold1_tailmirror": {
+          "total": 402,
+          "correct": 241,
+          "accuracy": 0.599502
+        },
+        "unmatched_gold2_tailmirror": {
+          "total": 402,
+          "correct": 242,
+          "accuracy": 0.60199
+        },
+        "unmatched_random_tail_seed2044": {
+          "total": 402,
+          "correct": 234,
+          "accuracy": 0.58209
+        }
+      },
+      "idx3": {
+        "matched": {
+          "total": 402,
+          "correct": 238,
+          "accuracy": 0.59204
+        },
+        "na": {
+          "total": 402,
+          "correct": 230,
+          "accuracy": 0.572139
+        },
+        "unmatched_gold1_tailmirror": {
+          "total": 402,
+          "correct": 249,
+          "accuracy": 0.619403
+        },
+        "unmatched_gold2_tailmirror": {
+          "total": 402,
+          "correct": 238,
+          "accuracy": 0.59204
+        },
+        "unmatched_random_tail_seed2045": {
+          "total": 402,
+          "correct": 246,
+          "accuracy": 0.61194
+        }
+      },
+      "idx4": {
+        "matched": {
+          "total": 402,
+          "correct": 240,
+          "accuracy": 0.597015
+        },
+        "na": {
+          "total": 402,
+          "correct": 234,
+          "accuracy": 0.58209
+        },
+        "unmatched_gold1_tailmirror": {
+          "total": 402,
+          "correct": 244,
+          "accuracy": 0.606965
+        },
+        "unmatched_gold2_tailmirror": {
+          "total": 402,
+          "correct": 231,
+          "accuracy": 0.574627
+        },
+        "unmatched_random_tail_seed2046": {
+          "total": 402,
+          "correct": 232,
+          "accuracy": 0.577114
+        }
+      },
+      "idx5": {
+        "matched": {
+          "total": 402,
+          "correct": 253,
+          "accuracy": 0.629353
+        },
+        "na": {
+          "total": 402,
+          "correct": 247,
+          "accuracy": 0.614428
+        },
+        "unmatched_gold1_tailmirror": {
+          "total": 402,
+          "correct": 253,
+          "accuracy": 0.629353
+        },
+        "unmatched_gold2_tailmirror": {
+          "total": 402,
+          "correct": 254,
+          "accuracy": 0.631841
+        },
+        "unmatched_random_tail_seed2047": {
+          "total": 402,
+          "correct": 254,
+          "accuracy": 0.631841
+        }
+      }
+    },
+    "beginning_tail": {
+      "idx0": {
+        "matched": {
+          "total": 402,
+          "correct": 242,
+          "accuracy": 0.60199
+        },
+        "na": {
+          "total": 402,
+          "correct": 226,
+          "accuracy": 0.562189
+        },
+        "unmatched_gold1_midsectionmirror": {
+          "total": 402,
+          "correct": 225,
+          "accuracy": 0.559701
+        },
+        "unmatched_gold2_midsectionmirror": {
+          "total": 402,
+          "correct": 235,
+          "accuracy": 0.584577
+        },
+        "unmatched_random_midsection_seed1042": {
+          "total": 402,
+          "correct": 239,
+          "accuracy": 0.594527
+        }
+      },
+      "idx1": {
+        "matched": {
+          "total": 402,
+          "correct": 225,
+          "accuracy": 0.559701
+        },
+        "na": {
+          "total": 402,
+          "correct": 229,
+          "accuracy": 0.569652
+        },
+        "unmatched_gold1_midsectionmirror": {
+          "total": 402,
+          "correct": 219,
+          "accuracy": 0.544776
+        },
+        "unmatched_gold2_midsectionmirror": {
+          "total": 402,
+          "correct": 224,
+          "accuracy": 0.557214
+        },
+        "unmatched_random_midsection_seed1043": {
+          "total": 402,
+          "correct": 230,
+          "accuracy": 0.572139
+        }
+      },
+      "idx2": {
+        "matched": {
+          "total": 402,
+          "correct": 226,
+          "accuracy": 0.562189
+        },
+        "na": {
+          "total": 402,
+          "correct": 231,
+          "accuracy": 0.574627
+        },
+        "unmatched_gold1_midsectionmirror": {
+          "total": 402,
+          "correct": 234,
+          "accuracy": 0.58209
+        },
+        "unmatched_gold2_midsectionmirror": {
+          "total": 402,
+          "correct": 229,
+          "accuracy": 0.569652
+        },
+        "unmatched_random_midsection_seed1044": {
+          "total": 402,
+          "correct": 230,
+          "accuracy": 0.572139
+        }
+      },
+      "idx3": {
+        "matched": {
+          "total": 402,
+          "correct": 242,
+          "accuracy": 0.60199
+        },
+        "na": {
+          "total": 402,
+          "correct": 228,
+          "accuracy": 0.567164
+        },
+        "unmatched_gold1_midsectionmirror": {
+          "total": 402,
+          "correct": 237,
+          "accuracy": 0.589552
+        },
+        "unmatched_gold2_midsectionmirror": {
+          "total": 402,
+          "correct": 239,
+          "accuracy": 0.594527
+        },
+        "unmatched_random_midsection_seed1045": {
+          "total": 402,
+          "correct": 231,
+          "accuracy": 0.574627
+        }
+      },
+      "idx4": {
+        "matched": {
+          "total": 402,
+          "correct": 232,
+          "accuracy": 0.577114
+        },
+        "na": {
+          "total": 402,
+          "correct": 225,
+          "accuracy": 0.559701
+        },
+        "unmatched_gold1_midsectionmirror": {
+          "total": 402,
+          "correct": 234,
+          "accuracy": 0.58209
+        },
+        "unmatched_gold2_midsectionmirror": {
+          "total": 402,
+          "correct": 233,
+          "accuracy": 0.579602
+        },
+        "unmatched_random_midsection_seed1046": {
+          "total": 402,
+          "correct": 229,
+          "accuracy": 0.569652
+        }
+      },
+      "idx5": {
+        "matched": {
+          "total": 402,
+          "correct": 243,
+          "accuracy": 0.604478
+        },
+        "na": {
+          "total": 402,
+          "correct": 236,
+          "accuracy": 0.587065
+        },
+        "unmatched_gold1_midsectionmirror": {
+          "total": 402,
+          "correct": 250,
+          "accuracy": 0.621891
+        },
+        "unmatched_gold2_midsectionmirror": {
+          "total": 402,
+          "correct": 247,
+          "accuracy": 0.614428
+        },
+        "unmatched_random_midsection_seed1047": {
+          "total": 402,
+          "correct": 245,
+          "accuracy": 0.609453
+        }
+      }
+    },
+    "midsection_tail": {
+      "idx0": {
+        "matched": {
+          "total": 402,
+          "correct": 251,
+          "accuracy": 0.624378
+        },
+        "na": {
+          "total": 402,
+          "correct": 236,
+          "accuracy": 0.587065
+        },
+        "unmatched_gold1_beginningmirror": {
+          "total": 402,
+          "correct": 241,
+          "accuracy": 0.599502
+        },
+        "unmatched_gold2_beginningmirror": {
+          "total": 402,
+          "correct": 237,
+          "accuracy": 0.589552
+        },
+        "unmatched_random_beginning_seed42": {
+          "total": 402,
+          "correct": 250,
+          "accuracy": 0.621891
+        }
+      },
+      "idx1": {
+        "matched": {
+          "total": 402,
+          "correct": 242,
+          "accuracy": 0.60199
+        },
+        "na": {
+          "total": 402,
+          "correct": 235,
+          "accuracy": 0.584577
+        },
+        "unmatched_gold1_beginningmirror": {
+          "total": 402,
+          "correct": 242,
+          "accuracy": 0.60199
+        },
+        "unmatched_gold2_beginningmirror": {
+          "total": 402,
+          "correct": 241,
+          "accuracy": 0.599502
+        },
+        "unmatched_random_beginning_seed43": {
+          "total": 402,
+          "correct": 249,
+          "accuracy": 0.619403
+        }
+      },
+      "idx2": {
+        "matched": {
+          "total": 402,
+          "correct": 239,
+          "accuracy": 0.594527
+        },
+        "na": {
+          "total": 402,
+          "correct": 231,
+          "accuracy": 0.574627
+        },
+        "unmatched_gold1_beginningmirror": {
+          "total": 402,
+          "correct": 243,
+          "accuracy": 0.604478
+        },
+        "unmatched_gold2_beginningmirror": {
+          "total": 402,
+          "correct": 248,
+          "accuracy": 0.616915
+        },
+        "unmatched_random_beginning_seed44": {
+          "total": 402,
+          "correct": 242,
+          "accuracy": 0.60199
+        }
+      },
+      "idx3": {
+        "matched": {
+          "total": 402,
+          "correct": 248,
+          "accuracy": 0.616915
+        },
+        "na": {
+          "total": 402,
+          "correct": 236,
+          "accuracy": 0.587065
+        },
+        "unmatched_gold1_beginningmirror": {
+          "total": 402,
+          "correct": 243,
+          "accuracy": 0.604478
+        },
+        "unmatched_gold2_beginningmirror": {
+          "total": 402,
+          "correct": 241,
+          "accuracy": 0.599502
+        },
+        "unmatched_random_beginning_seed45": {
+          "total": 402,
+          "correct": 239,
+          "accuracy": 0.594527
+        }
+      },
+      "idx4": {
+        "matched": {
+          "total": 402,
+          "correct": 244,
+          "accuracy": 0.606965
+        },
+        "na": {
+          "total": 402,
+          "correct": 235,
+          "accuracy": 0.584577
+        },
+        "unmatched_gold1_beginningmirror": {
+          "total": 402,
+          "correct": 237,
+          "accuracy": 0.589552
+        },
+        "unmatched_gold2_beginningmirror": {
+          "total": 402,
+          "correct": 241,
+          "accuracy": 0.599502
+        },
+        "unmatched_random_beginning_seed46": {
+          "total": 402,
+          "correct": 239,
+          "accuracy": 0.594527
+        }
+      },
+      "idx5": {
+        "matched": {
+          "total": 402,
+          "correct": 251,
+          "accuracy": 0.624378
+        },
+        "na": {
+          "total": 402,
+          "correct": 247,
+          "accuracy": 0.614428
+        },
+        "unmatched_gold1_beginningmirror": {
+          "total": 402,
+          "correct": 251,
+          "accuracy": 0.624378
+        },
+        "unmatched_gold2_beginningmirror": {
+          "total": 402,
+          "correct": 243,
+          "accuracy": 0.604478
+        },
+        "unmatched_random_beginning_seed47": {
+          "total": 402,
+          "correct": 253,
+          "accuracy": 0.629353
+        }
+      }
+    }
+  },
+  "Qwen3-4B-Think": {
+    "beginning_midsection": {
+      "idx0": {
+        "matched": {
+          "total": 402,
+          "correct": 304,
+          "accuracy": 0.756219
+        },
+        "na": {
+          "total": 402,
+          "correct": 299,
+          "accuracy": 0.743781
+        },
+        "unmatched_gold1_tailmirror": {
+          "total": 402,
+          "correct": 309,
+          "accuracy": 0.768657
+        },
+        "unmatched_gold2_tailmirror": {
+          "total": 402,
+          "correct": 290,
+          "accuracy": 0.721393
+        },
+        "unmatched_random_tail_seed2042": {
+          "total": 402,
+          "correct": 300,
+          "accuracy": 0.746269
+        }
+      },
+      "idx1": {
+        "matched": {
+          "total": 402,
+          "correct": 307,
+          "accuracy": 0.763682
+        },
+        "na": {
+          "total": 402,
+          "correct": 278,
+          "accuracy": 0.691542
+        },
+        "unmatched_gold1_tailmirror": {
+          "total": 402,
+          "correct": 293,
+          "accuracy": 0.728856
+        },
+        "unmatched_gold2_tailmirror": {
+          "total": 402,
+          "correct": 297,
+          "accuracy": 0.738806
+        },
+        "unmatched_random_tail_seed2043": {
+          "total": 402,
+          "correct": 290,
+          "accuracy": 0.721393
+        }
+      },
+      "idx2": {
+        "matched": {
+          "total": 402,
+          "correct": 292,
+          "accuracy": 0.726368
+        },
+        "na": {
+          "total": 402,
+          "correct": 288,
+          "accuracy": 0.716418
+        },
+        "unmatched_gold1_tailmirror": {
+          "total": 402,
+          "correct": 296,
+          "accuracy": 0.736318
+        },
+        "unmatched_gold2_tailmirror": {
+          "total": 402,
+          "correct": 291,
+          "accuracy": 0.723881
+        },
+        "unmatched_random_tail_seed2044": {
+          "total": 402,
+          "correct": 293,
+          "accuracy": 0.728856
+        }
+      },
+      "idx3": {
+        "matched": {
+          "total": 402,
+          "correct": 302,
+          "accuracy": 0.751244
+        },
+        "na": {
+          "total": 402,
+          "correct": 287,
+          "accuracy": 0.71393
+        },
+        "unmatched_gold1_tailmirror": {
+          "total": 402,
+          "correct": 292,
+          "accuracy": 0.726368
+        },
+        "unmatched_gold2_tailmirror": {
+          "total": 402,
+          "correct": 294,
+          "accuracy": 0.731343
+        },
+        "unmatched_random_tail_seed2045": {
+          "total": 402,
+          "correct": 291,
+          "accuracy": 0.723881
+        }
+      },
+      "idx4": {
+        "matched": {
+          "total": 402,
+          "correct": 299,
+          "accuracy": 0.743781
+        },
+        "na": {
+          "total": 402,
+          "correct": 296,
+          "accuracy": 0.736318
+        },
+        "unmatched_gold1_tailmirror": {
+          "total": 402,
+          "correct": 291,
+          "accuracy": 0.723881
+        },
+        "unmatched_gold2_tailmirror": {
+          "total": 402,
+          "correct": 283,
+          "accuracy": 0.70398
+        },
+        "unmatched_random_tail_seed2046": {
+          "total": 402,
+          "correct": 297,
+          "accuracy": 0.738806
+        }
+      },
+      "idx5": {
+        "matched": {
+          "total": 402,
+          "correct": 300,
+          "accuracy": 0.746269
+        },
+        "na": {
+          "total": 402,
+          "correct": 300,
+          "accuracy": 0.746269
+        },
+        "unmatched_gold1_tailmirror": {
+          "total": 402,
+          "correct": 282,
+          "accuracy": 0.701493
+        },
+        "unmatched_gold2_tailmirror": {
+          "total": 402,
+          "correct": 296,
+          "accuracy": 0.736318
+        },
+        "unmatched_random_tail_seed2047": {
+          "total": 402,
+          "correct": 291,
+          "accuracy": 0.723881
+        }
+      }
+    },
+    "beginning_tail": {
+      "idx0": {
+        "matched": {
+          "total": 402,
+          "correct": 298,
+          "accuracy": 0.741294
+        },
+        "na": {
+          "total": 402,
+          "correct": 289,
+          "accuracy": 0.718905
+        },
+        "unmatched_gold1_midsectionmirror": {
+          "total": 402,
+          "correct": 291,
+          "accuracy": 0.723881
+        },
+        "unmatched_gold2_midsectionmirror": {
+          "total": 402,
+          "correct": 287,
+          "accuracy": 0.71393
+        },
+        "unmatched_random_midsection_seed1042": {
+          "total": 402,
+          "correct": 289,
+          "accuracy": 0.718905
+        }
+      },
+      "idx1": {
+        "matched": {
+          "total": 402,
+          "correct": 289,
+          "accuracy": 0.718905
+        },
+        "na": {
+          "total": 402,
+          "correct": 279,
+          "accuracy": 0.69403
+        },
+        "unmatched_gold1_midsectionmirror": {
+          "total": 402,
+          "correct": 287,
+          "accuracy": 0.71393
+        },
+        "unmatched_gold2_midsectionmirror": {
+          "total": 402,
+          "correct": 288,
+          "accuracy": 0.716418
+        },
+        "unmatched_random_midsection_seed1043": {
+          "total": 402,
+          "correct": 284,
+          "accuracy": 0.706468
+        }
+      },
+      "idx2": {
+        "matched": {
+          "total": 402,
+          "correct": 302,
+          "accuracy": 0.751244
+        },
+        "na": {
+          "total": 402,
+          "correct": 288,
+          "accuracy": 0.716418
+        },
+        "unmatched_gold1_midsectionmirror": {
+          "total": 402,
+          "correct": 301,
+          "accuracy": 0.748756
+        },
+        "unmatched_gold2_midsectionmirror": {
+          "total": 402,
+          "correct": 287,
+          "accuracy": 0.71393
+        },
+        "unmatched_random_midsection_seed1044": {
+          "total": 402,
+          "correct": 293,
+          "accuracy": 0.728856
+        }
+      },
+      "idx3": {
+        "matched": {
+          "total": 402,
+          "correct": 293,
+          "accuracy": 0.728856
+        },
+        "na": {
+          "total": 402,
+          "correct": 290,
+          "accuracy": 0.721393
+        },
+        "unmatched_gold1_midsectionmirror": {
+          "total": 402,
+          "correct": 296,
+          "accuracy": 0.736318
+        },
+        "unmatched_gold2_midsectionmirror": {
+          "total": 402,
+          "correct": 284,
+          "accuracy": 0.706468
+        },
+        "unmatched_random_midsection_seed1045": {
+          "total": 402,
+          "correct": 286,
+          "accuracy": 0.711443
+        }
+      },
+      "idx4": {
+        "matched": {
+          "total": 402,
+          "correct": 289,
+          "accuracy": 0.718905
+        },
+        "na": {
+          "total": 402,
+          "correct": 296,
+          "accuracy": 0.736318
+        },
+        "unmatched_gold1_midsectionmirror": {
+          "total": 402,
+          "correct": 304,
+          "accuracy": 0.756219
+        },
+        "unmatched_gold2_midsectionmirror": {
+          "total": 402,
+          "correct": 296,
+          "accuracy": 0.736318
+        },
+        "unmatched_random_midsection_seed1046": {
+          "total": 402,
+          "correct": 292,
+          "accuracy": 0.726368
+        }
+      },
+      "idx5": {
+        "matched": {
+          "total": 402,
+          "correct": 305,
+          "accuracy": 0.758706
+        },
+        "na": {
+          "total": 402,
+          "correct": 297,
+          "accuracy": 0.738806
+        },
+        "unmatched_gold1_midsectionmirror": {
+          "total": 402,
+          "correct": 292,
+          "accuracy": 0.726368
+        },
+        "unmatched_gold2_midsectionmirror": {
+          "total": 402,
+          "correct": 293,
+          "accuracy": 0.728856
+        },
+        "unmatched_random_midsection_seed1047": {
+          "total": 402,
+          "correct": 298,
+          "accuracy": 0.741294
+        }
+      }
+    },
+    "midsection_tail": {
+      "idx0": {
+        "matched": {
+          "total": 402,
+          "correct": 303,
+          "accuracy": 0.753731
+        },
+        "na": {
+          "total": 402,
+          "correct": 298,
+          "accuracy": 0.741294
+        },
+        "unmatched_gold1_beginningmirror": {
+          "total": 402,
+          "correct": 301,
+          "accuracy": 0.748756
+        },
+        "unmatched_gold2_beginningmirror": {
+          "total": 402,
+          "correct": 306,
+          "accuracy": 0.761194
+        },
+        "unmatched_random_beginning_seed42": {
+          "total": 402,
+          "correct": 297,
+          "accuracy": 0.738806
+        }
+      },
+      "idx1": {
+        "matched": {
+          "total": 402,
+          "correct": 296,
+          "accuracy": 0.736318
+        },
+        "na": {
+          "total": 402,
+          "correct": 297,
+          "accuracy": 0.738806
+        },
+        "unmatched_gold1_beginningmirror": {
+          "total": 402,
+          "correct": 296,
+          "accuracy": 0.736318
+        },
+        "unmatched_gold2_beginningmirror": {
+          "total": 402,
+          "correct": 287,
+          "accuracy": 0.71393
+        },
+        "unmatched_random_beginning_seed43": {
+          "total": 402,
+          "correct": 291,
+          "accuracy": 0.723881
+        }
+      },
+      "idx2": {
+        "matched": {
+          "total": 402,
+          "correct": 293,
+          "accuracy": 0.728856
+        },
+        "na": {
+          "total": 402,
+          "correct": 289,
+          "accuracy": 0.718905
+        },
+        "unmatched_gold1_beginningmirror": {
+          "total": 402,
+          "correct": 293,
+          "accuracy": 0.728856
+        },
+        "unmatched_gold2_beginningmirror": {
+          "total": 402,
+          "correct": 289,
+          "accuracy": 0.718905
+        },
+        "unmatched_random_beginning_seed44": {
+          "total": 402,
+          "correct": 292,
+          "accuracy": 0.726368
+        }
+      },
+      "idx3": {
+        "matched": {
+          "total": 402,
+          "correct": 285,
+          "accuracy": 0.708955
+        },
+        "na": {
+          "total": 402,
+          "correct": 296,
+          "accuracy": 0.736318
+        },
+        "unmatched_gold1_beginningmirror": {
+          "total": 402,
+          "correct": 287,
+          "accuracy": 0.71393
+        },
+        "unmatched_gold2_beginningmirror": {
+          "total": 402,
+          "correct": 293,
+          "accuracy": 0.728856
+        },
+        "unmatched_random_beginning_seed45": {
+          "total": 402,
+          "correct": 286,
+          "accuracy": 0.711443
+        }
+      },
+      "idx4": {
+        "matched": {
+          "total": 402,
+          "correct": 303,
+          "accuracy": 0.753731
+        },
+        "na": {
+          "total": 402,
+          "correct": 306,
+          "accuracy": 0.761194
+        },
+        "unmatched_gold1_beginningmirror": {
+          "total": 402,
+          "correct": 306,
+          "accuracy": 0.761194
+        },
+        "unmatched_gold2_beginningmirror": {
+          "total": 402,
+          "correct": 295,
+          "accuracy": 0.733831
+        },
+        "unmatched_random_beginning_seed46": {
+          "total": 402,
+          "correct": 298,
+          "accuracy": 0.741294
+        }
+      },
+      "idx5": {
+        "matched": {
+          "total": 402,
+          "correct": 303,
+          "accuracy": 0.753731
+        },
+        "na": {
+          "total": 402,
+          "correct": 301,
+          "accuracy": 0.748756
+        },
+        "unmatched_gold1_beginningmirror": {
+          "total": 402,
+          "correct": 296,
+          "accuracy": 0.736318
+        },
+        "unmatched_gold2_beginningmirror": {
+          "total": 402,
+          "correct": 304,
+          "accuracy": 0.756219
+        },
+        "unmatched_random_beginning_seed47": {
+          "total": 402,
+          "correct": 307,
+          "accuracy": 0.763682
+        }
+      }
+    }
+  },
+  "Qwen3-8B": {
+    "beginning_midsection": {
+      "idx0": {
+        "matched": {
+          "total": 402,
+          "correct": 285,
+          "accuracy": 0.708955
+        },
+        "na": {
+          "total": 402,
+          "correct": 272,
+          "accuracy": 0.676617
+        },
+        "unmatched_gold1_tailmirror": {
+          "total": 402,
+          "correct": 263,
+          "accuracy": 0.654229
+        },
+        "unmatched_gold2_tailmirror": {
+          "total": 402,
+          "correct": 271,
+          "accuracy": 0.674129
+        },
+        "unmatched_random_tail_seed2042": {
+          "total": 402,
+          "correct": 274,
+          "accuracy": 0.681592
+        }
+      },
+      "idx1": {
+        "matched": {
+          "total": 402,
+          "correct": 271,
+          "accuracy": 0.674129
+        },
+        "na": {
+          "total": 402,
+          "correct": 255,
+          "accuracy": 0.634328
+        },
+        "unmatched_gold1_tailmirror": {
+          "total": 402,
+          "correct": 263,
+          "accuracy": 0.654229
+        },
+        "unmatched_gold2_tailmirror": {
+          "total": 402,
+          "correct": 261,
+          "accuracy": 0.649254
+        },
+        "unmatched_random_tail_seed2043": {
+          "total": 402,
+          "correct": 261,
+          "accuracy": 0.649254
+        }
+      },
+      "idx2": {
+        "matched": {
+          "total": 402,
+          "correct": 268,
+          "accuracy": 0.666667
+        },
+        "na": {
+          "total": 402,
+          "correct": 263,
+          "accuracy": 0.654229
+        },
+        "unmatched_gold1_tailmirror": {
+          "total": 402,
+          "correct": 260,
+          "accuracy": 0.646766
+        },
+        "unmatched_gold2_tailmirror": {
+          "total": 402,
+          "correct": 262,
+          "accuracy": 0.651741
+        },
+        "unmatched_random_tail_seed2044": {
+          "total": 402,
+          "correct": 256,
+          "accuracy": 0.636816
+        }
+      },
+      "idx3": {
+        "matched": {
+          "total": 402,
+          "correct": 261,
+          "accuracy": 0.649254
+        },
+        "na": {
+          "total": 402,
+          "correct": 264,
+          "accuracy": 0.656716
+        },
+        "unmatched_gold1_tailmirror": {
+          "total": 402,
+          "correct": 263,
+          "accuracy": 0.654229
+        },
+        "unmatched_gold2_tailmirror": {
+          "total": 402,
+          "correct": 258,
+          "accuracy": 0.641791
+        },
+        "unmatched_random_tail_seed2045": {
+          "total": 402,
+          "correct": 255,
+          "accuracy": 0.634328
+        }
+      },
+      "idx4": {
+        "matched": {
+          "total": 402,
+          "correct": 271,
+          "accuracy": 0.674129
+        },
+        "na": {
+          "total": 402,
+          "correct": 271,
+          "accuracy": 0.674129
+        },
+        "unmatched_gold1_tailmirror": {
+          "total": 402,
+          "correct": 275,
+          "accuracy": 0.68408
+        },
+        "unmatched_gold2_tailmirror": {
+          "total": 402,
+          "correct": 264,
+          "accuracy": 0.656716
+        },
+        "unmatched_random_tail_seed2046": {
+          "total": 402,
+          "correct": 265,
+          "accuracy": 0.659204
+        }
+      },
+      "idx5": {
+        "matched": {
+          "total": 402,
+          "correct": 264,
+          "accuracy": 0.656716
+        },
+        "na": {
+          "total": 402,
+          "correct": 267,
+          "accuracy": 0.664179
+        },
+        "unmatched_gold1_tailmirror": {
+          "total": 402,
+          "correct": 268,
+          "accuracy": 0.666667
+        },
+        "unmatched_gold2_tailmirror": {
+          "total": 402,
+          "correct": 262,
+          "accuracy": 0.651741
+        },
+        "unmatched_random_tail_seed2047": {
+          "total": 402,
+          "correct": 269,
+          "accuracy": 0.669154
+        }
+      }
+    },
+    "beginning_tail": {
+      "idx0": {
+        "matched": {
+          "total": 402,
+          "correct": 261,
+          "accuracy": 0.649254
+        },
+        "na": {
+          "total": 402,
+          "correct": 257,
+          "accuracy": 0.639303
+        },
+        "unmatched_gold1_midsectionmirror": {
+          "total": 402,
+          "correct": 261,
+          "accuracy": 0.649254
+        },
+        "unmatched_gold2_midsectionmirror": {
+          "total": 402,
+          "correct": 268,
+          "accuracy": 0.666667
+        },
+        "unmatched_random_midsection_seed1042": {
+          "total": 402,
+          "correct": 266,
+          "accuracy": 0.661692
+        }
+      },
+      "idx1": {
+        "matched": {
+          "total": 402,
+          "correct": 259,
+          "accuracy": 0.644279
+        },
+        "na": {
+          "total": 402,
+          "correct": 250,
+          "accuracy": 0.621891
+        },
+        "unmatched_gold1_midsectionmirror": {
+          "total": 402,
+          "correct": 262,
+          "accuracy": 0.651741
+        },
+        "unmatched_gold2_midsectionmirror": {
+          "total": 402,
+          "correct": 263,
+          "accuracy": 0.654229
+        },
+        "unmatched_random_midsection_seed1043": {
+          "total": 402,
+          "correct": 255,
+          "accuracy": 0.634328
+        }
+      },
+      "idx2": {
+        "matched": {
+          "total": 402,
+          "correct": 271,
+          "accuracy": 0.674129
+        },
+        "na": {
+          "total": 402,
+          "correct": 255,
+          "accuracy": 0.634328
+        },
+        "unmatched_gold1_midsectionmirror": {
+          "total": 402,
+          "correct": 263,
+          "accuracy": 0.654229
+        },
+        "unmatched_gold2_midsectionmirror": {
+          "total": 402,
+          "correct": 260,
+          "accuracy": 0.646766
+        },
+        "unmatched_random_midsection_seed1044": {
+          "total": 402,
+          "correct": 266,
+          "accuracy": 0.661692
+        }
+      },
+      "idx3": {
+        "matched": {
+          "total": 402,
+          "correct": 265,
+          "accuracy": 0.659204
+        },
+        "na": {
+          "total": 402,
+          "correct": 264,
+          "accuracy": 0.656716
+        },
+        "unmatched_gold1_midsectionmirror": {
+          "total": 402,
+          "correct": 270,
+          "accuracy": 0.671642
+        },
+        "unmatched_gold2_midsectionmirror": {
+          "total": 402,
+          "correct": 266,
+          "accuracy": 0.661692
+        },
+        "unmatched_random_midsection_seed1045": {
+          "total": 402,
+          "correct": 267,
+          "accuracy": 0.664179
+        }
+      },
+      "idx4": {
+        "matched": {
+          "total": 402,
+          "correct": 267,
+          "accuracy": 0.664179
+        },
+        "na": {
+          "total": 402,
+          "correct": 266,
+          "accuracy": 0.661692
+        },
+        "unmatched_gold1_midsectionmirror": {
+          "total": 402,
+          "correct": 275,
+          "accuracy": 0.68408
+        },
+        "unmatched_gold2_midsectionmirror": {
+          "total": 402,
+          "correct": 271,
+          "accuracy": 0.674129
+        },
+        "unmatched_random_midsection_seed1046": {
+          "total": 402,
+          "correct": 271,
+          "accuracy": 0.674129
+        }
+      },
+      "idx5": {
+        "matched": {
+          "total": 402,
+          "correct": 279,
+          "accuracy": 0.69403
+        },
+        "na": {
+          "total": 402,
+          "correct": 262,
+          "accuracy": 0.651741
+        },
+        "unmatched_gold1_midsectionmirror": {
+          "total": 402,
+          "correct": 277,
+          "accuracy": 0.689055
+        },
+        "unmatched_gold2_midsectionmirror": {
+          "total": 402,
+          "correct": 267,
+          "accuracy": 0.664179
+        },
+        "unmatched_random_midsection_seed1047": {
+          "total": 402,
+          "correct": 264,
+          "accuracy": 0.656716
+        }
+      }
+    },
+    "midsection_tail": {
+      "idx0": {
+        "matched": {
+          "total": 402,
+          "correct": 280,
+          "accuracy": 0.696517
+        },
+        "na": {
+          "total": 402,
+          "correct": 259,
+          "accuracy": 0.644279
+        },
+        "unmatched_gold1_beginningmirror": {
+          "total": 402,
+          "correct": 263,
+          "accuracy": 0.654229
+        },
+        "unmatched_gold2_beginningmirror": {
+          "total": 402,
+          "correct": 261,
+          "accuracy": 0.649254
+        },
+        "unmatched_random_beginning_seed42": {
+          "total": 402,
+          "correct": 267,
+          "accuracy": 0.664179
+        }
+      },
+      "idx1": {
+        "matched": {
+          "total": 402,
+          "correct": 268,
+          "accuracy": 0.666667
+        },
+        "na": {
+          "total": 402,
+          "correct": 260,
+          "accuracy": 0.646766
+        },
+        "unmatched_gold1_beginningmirror": {
+          "total": 402,
+          "correct": 275,
+          "accuracy": 0.68408
+        },
+        "unmatched_gold2_beginningmirror": {
+          "total": 402,
+          "correct": 270,
+          "accuracy": 0.671642
+        },
+        "unmatched_random_beginning_seed43": {
+          "total": 402,
+          "correct": 268,
+          "accuracy": 0.666667
+        }
+      },
+      "idx2": {
+        "matched": {
+          "total": 402,
+          "correct": 270,
+          "accuracy": 0.671642
+        },
+        "na": {
+          "total": 402,
+          "correct": 259,
+          "accuracy": 0.644279
+        },
+        "unmatched_gold1_beginningmirror": {
+          "total": 402,
+          "correct": 276,
+          "accuracy": 0.686567
+        },
+        "unmatched_gold2_beginningmirror": {
+          "total": 402,
+          "correct": 271,
+          "accuracy": 0.674129
+        },
+        "unmatched_random_beginning_seed44": {
+          "total": 402,
+          "correct": 272,
+          "accuracy": 0.676617
+        }
+      },
+      "idx3": {
+        "matched": {
+          "total": 402,
+          "correct": 271,
+          "accuracy": 0.674129
+        },
+        "na": {
+          "total": 402,
+          "correct": 269,
+          "accuracy": 0.669154
+        },
+        "unmatched_gold1_beginningmirror": {
+          "total": 402,
+          "correct": 273,
+          "accuracy": 0.679104
+        },
+        "unmatched_gold2_beginningmirror": {
+          "total": 402,
+          "correct": 265,
+          "accuracy": 0.659204
+        },
+        "unmatched_random_beginning_seed45": {
+          "total": 402,
+          "correct": 274,
+          "accuracy": 0.681592
+        }
+      },
+      "idx4": {
+        "matched": {
+          "total": 402,
+          "correct": 271,
+          "accuracy": 0.674129
+        },
+        "na": {
+          "total": 402,
+          "correct": 267,
+          "accuracy": 0.664179
+        },
+        "unmatched_gold1_beginningmirror": {
+          "total": 402,
+          "correct": 269,
+          "accuracy": 0.669154
+        },
+        "unmatched_gold2_beginningmirror": {
+          "total": 402,
+          "correct": 271,
+          "accuracy": 0.674129
+        },
+        "unmatched_random_beginning_seed46": {
+          "total": 402,
+          "correct": 272,
+          "accuracy": 0.676617
+        }
+      },
+      "idx5": {
+        "matched": {
+          "total": 402,
+          "correct": 265,
+          "accuracy": 0.659204
+        },
+        "na": {
+          "total": 402,
+          "correct": 268,
+          "accuracy": 0.666667
+        },
+        "unmatched_gold1_beginningmirror": {
+          "total": 402,
+          "correct": 266,
+          "accuracy": 0.661692
+        },
+        "unmatched_gold2_beginningmirror": {
+          "total": 402,
+          "correct": 268,
+          "accuracy": 0.666667
+        },
+        "unmatched_random_beginning_seed47": {
+          "total": 402,
+          "correct": 276,
+          "accuracy": 0.686567
+        }
+      }
+    }
+  },
+  "Qwen3-8B-Think": {
+    "beginning_midsection": {
+      "idx0": {
+        "matched": {
+          "total": 402,
+          "correct": 317,
+          "accuracy": 0.788557
+        },
+        "na": {
+          "total": 402,
+          "correct": 301,
+          "accuracy": 0.748756
+        },
+        "unmatched_gold1_tailmirror": {
+          "total": 402,
+          "correct": 312,
+          "accuracy": 0.776119
+        },
+        "unmatched_gold2_tailmirror": {
+          "total": 402,
+          "correct": 309,
+          "accuracy": 0.768657
+        },
+        "unmatched_random_tail_seed2042": {
+          "total": 402,
+          "correct": 316,
+          "accuracy": 0.78607
+        }
+      },
+      "idx1": {
+        "matched": {
+          "total": 402,
+          "correct": 315,
+          "accuracy": 0.783582
+        },
+        "na": {
+          "total": 402,
+          "correct": 296,
+          "accuracy": 0.736318
+        },
+        "unmatched_gold1_tailmirror": {
+          "total": 402,
+          "correct": 309,
+          "accuracy": 0.768657
+        },
+        "unmatched_gold2_tailmirror": {
+          "total": 402,
+          "correct": 307,
+          "accuracy": 0.763682
+        },
+        "unmatched_random_tail_seed2043": {
+          "total": 402,
+          "correct": 303,
+          "accuracy": 0.753731
+        }
+      },
+      "idx2": {
+        "matched": {
+          "total": 402,
+          "correct": 313,
+          "accuracy": 0.778607
+        },
+        "na": {
+          "total": 402,
+          "correct": 296,
+          "accuracy": 0.736318
+        },
+        "unmatched_gold1_tailmirror": {
+          "total": 402,
+          "correct": 304,
+          "accuracy": 0.756219
+        },
+        "unmatched_gold2_tailmirror": {
+          "total": 402,
+          "correct": 306,
+          "accuracy": 0.761194
+        },
+        "unmatched_random_tail_seed2044": {
+          "total": 402,
+          "correct": 309,
+          "accuracy": 0.768657
+        }
+      },
+      "idx3": {
+        "matched": {
+          "total": 402,
+          "correct": 310,
+          "accuracy": 0.771144
+        },
+        "na": {
+          "total": 402,
+          "correct": 301,
+          "accuracy": 0.748756
+        },
+        "unmatched_gold1_tailmirror": {
+          "total": 402,
+          "correct": 307,
+          "accuracy": 0.763682
+        },
+        "unmatched_gold2_tailmirror": {
+          "total": 402,
+          "correct": 304,
+          "accuracy": 0.756219
+        },
+        "unmatched_random_tail_seed2045": {
+          "total": 402,
+          "correct": 294,
+          "accuracy": 0.731343
+        }
+      },
+      "idx4": {
+        "matched": {
+          "total": 402,
+          "correct": 305,
+          "accuracy": 0.758706
+        },
+        "na": {
+          "total": 402,
+          "correct": 302,
+          "accuracy": 0.751244
+        },
+        "unmatched_gold1_tailmirror": {
+          "total": 402,
+          "correct": 311,
+          "accuracy": 0.773632
+        },
+        "unmatched_gold2_tailmirror": {
+          "total": 402,
+          "correct": 306,
+          "accuracy": 0.761194
+        },
+        "unmatched_random_tail_seed2046": {
+          "total": 402,
+          "correct": 310,
+          "accuracy": 0.771144
+        }
+      },
+      "idx5": {
+        "matched": {
+          "total": 402,
+          "correct": 305,
+          "accuracy": 0.758706
+        },
+        "na": {
+          "total": 402,
+          "correct": 300,
+          "accuracy": 0.746269
+        },
+        "unmatched_gold1_tailmirror": {
+          "total": 402,
+          "correct": 307,
+          "accuracy": 0.763682
+        },
+        "unmatched_gold2_tailmirror": {
+          "total": 402,
+          "correct": 307,
+          "accuracy": 0.763682
+        },
+        "unmatched_random_tail_seed2047": {
+          "total": 402,
+          "correct": 305,
+          "accuracy": 0.758706
+        }
+      }
+    },
+    "beginning_tail": {
+      "idx0": {
+        "matched": {
+          "total": 402,
+          "correct": 299,
+          "accuracy": 0.743781
+        },
+        "na": {
+          "total": 402,
+          "correct": 298,
+          "accuracy": 0.741294
+        },
+        "unmatched_gold1_midsectionmirror": {
+          "total": 402,
+          "correct": 300,
+          "accuracy": 0.746269
+        },
+        "unmatched_gold2_midsectionmirror": {
+          "total": 402,
+          "correct": 302,
+          "accuracy": 0.751244
+        },
+        "unmatched_random_midsection_seed1042": {
+          "total": 402,
+          "correct": 300,
+          "accuracy": 0.746269
+        }
+      },
+      "idx1": {
+        "matched": {
+          "total": 402,
+          "correct": 305,
+          "accuracy": 0.758706
+        },
+        "na": {
+          "total": 402,
+          "correct": 301,
+          "accuracy": 0.748756
+        },
+        "unmatched_gold1_midsectionmirror": {
+          "total": 402,
+          "correct": 308,
+          "accuracy": 0.766169
+        },
+        "unmatched_gold2_midsectionmirror": {
+          "total": 402,
+          "correct": 296,
+          "accuracy": 0.736318
+        },
+        "unmatched_random_midsection_seed1043": {
+          "total": 402,
+          "correct": 293,
+          "accuracy": 0.728856
+        }
+      },
+      "idx2": {
+        "matched": {
+          "total": 402,
+          "correct": 313,
+          "accuracy": 0.778607
+        },
+        "na": {
+          "total": 402,
+          "correct": 291,
+          "accuracy": 0.723881
+        },
+        "unmatched_gold1_midsectionmirror": {
+          "total": 402,
+          "correct": 305,
+          "accuracy": 0.758706
+        },
+        "unmatched_gold2_midsectionmirror": {
+          "total": 402,
+          "correct": 302,
+          "accuracy": 0.751244
+        },
+        "unmatched_random_midsection_seed1044": {
+          "total": 402,
+          "correct": 296,
+          "accuracy": 0.736318
+        }
+      },
+      "idx3": {
+        "matched": {
+          "total": 402,
+          "correct": 318,
+          "accuracy": 0.791045
+        },
+        "na": {
+          "total": 402,
+          "correct": 300,
+          "accuracy": 0.746269
+        },
+        "unmatched_gold1_midsectionmirror": {
+          "total": 402,
+          "correct": 313,
+          "accuracy": 0.778607
+        },
+        "unmatched_gold2_midsectionmirror": {
+          "total": 402,
+          "correct": 304,
+          "accuracy": 0.756219
+        },
+        "unmatched_random_midsection_seed1045": {
+          "total": 402,
+          "correct": 304,
+          "accuracy": 0.756219
+        }
+      },
+      "idx4": {
+        "matched": {
+          "total": 402,
+          "correct": 307,
+          "accuracy": 0.763682
+        },
+        "na": {
+          "total": 402,
+          "correct": 308,
+          "accuracy": 0.766169
+        },
+        "unmatched_gold1_midsectionmirror": {
+          "total": 402,
+          "correct": 311,
+          "accuracy": 0.773632
+        },
+        "unmatched_gold2_midsectionmirror": {
+          "total": 402,
+          "correct": 304,
+          "accuracy": 0.756219
+        },
+        "unmatched_random_midsection_seed1046": {
+          "total": 402,
+          "correct": 299,
+          "accuracy": 0.743781
+        }
+      },
+      "idx5": {
+        "matched": {
+          "total": 402,
+          "correct": 305,
+          "accuracy": 0.758706
+        },
+        "na": {
+          "total": 402,
+          "correct": 304,
+          "accuracy": 0.756219
+        },
+        "unmatched_gold1_midsectionmirror": {
+          "total": 402,
+          "correct": 299,
+          "accuracy": 0.743781
+        },
+        "unmatched_gold2_midsectionmirror": {
+          "total": 402,
+          "correct": 302,
+          "accuracy": 0.751244
+        },
+        "unmatched_random_midsection_seed1047": {
+          "total": 402,
+          "correct": 300,
+          "accuracy": 0.746269
+        }
+      }
+    },
+    "midsection_tail": {
+      "idx0": {
+        "matched": {
+          "total": 402,
+          "correct": 307,
+          "accuracy": 0.763682
+        },
+        "na": {
+          "total": 402,
+          "correct": 301,
+          "accuracy": 0.748756
+        },
+        "unmatched_gold1_beginningmirror": {
+          "total": 402,
+          "correct": 302,
+          "accuracy": 0.751244
+        },
+        "unmatched_gold2_beginningmirror": {
+          "total": 402,
+          "correct": 296,
+          "accuracy": 0.736318
+        },
+        "unmatched_random_beginning_seed42": {
+          "total": 402,
+          "correct": 297,
+          "accuracy": 0.738806
+        }
+      },
+      "idx1": {
+        "matched": {
+          "total": 402,
+          "correct": 297,
+          "accuracy": 0.738806
+        },
+        "na": {
+          "total": 402,
+          "correct": 298,
+          "accuracy": 0.741294
+        },
+        "unmatched_gold1_beginningmirror": {
+          "total": 402,
+          "correct": 305,
+          "accuracy": 0.758706
+        },
+        "unmatched_gold2_beginningmirror": {
+          "total": 402,
+          "correct": 307,
+          "accuracy": 0.763682
+        },
+        "unmatched_random_beginning_seed43": {
+          "total": 402,
+          "correct": 299,
+          "accuracy": 0.743781
+        }
+      },
+      "idx2": {
+        "matched": {
+          "total": 402,
+          "correct": 300,
+          "accuracy": 0.746269
+        },
+        "na": {
+          "total": 402,
+          "correct": 290,
+          "accuracy": 0.721393
+        },
+        "unmatched_gold1_beginningmirror": {
+          "total": 402,
+          "correct": 300,
+          "accuracy": 0.746269
+        },
+        "unmatched_gold2_beginningmirror": {
+          "total": 402,
+          "correct": 303,
+          "accuracy": 0.753731
+        },
+        "unmatched_random_beginning_seed44": {
+          "total": 402,
+          "correct": 297,
+          "accuracy": 0.738806
+        }
+      },
+      "idx3": {
+        "matched": {
+          "total": 402,
+          "correct": 297,
+          "accuracy": 0.738806
+        },
+        "na": {
+          "total": 402,
+          "correct": 292,
+          "accuracy": 0.726368
+        },
+        "unmatched_gold1_beginningmirror": {
+          "total": 402,
+          "correct": 297,
+          "accuracy": 0.738806
+        },
+        "unmatched_gold2_beginningmirror": {
+          "total": 402,
+          "correct": 309,
+          "accuracy": 0.768657
+        },
+        "unmatched_random_beginning_seed45": {
+          "total": 402,
+          "correct": 293,
+          "accuracy": 0.728856
+        }
+      },
+      "idx4": {
+        "matched": {
+          "total": 402,
+          "correct": 302,
+          "accuracy": 0.751244
+        },
+        "na": {
+          "total": 402,
+          "correct": 297,
+          "accuracy": 0.738806
+        },
+        "unmatched_gold1_beginningmirror": {
+          "total": 402,
+          "correct": 302,
+          "accuracy": 0.751244
+        },
+        "unmatched_gold2_beginningmirror": {
+          "total": 402,
+          "correct": 309,
+          "accuracy": 0.768657
+        },
+        "unmatched_random_beginning_seed46": {
+          "total": 402,
+          "correct": 304,
+          "accuracy": 0.756219
+        }
+      },
+      "idx5": {
+        "matched": {
+          "total": 402,
+          "correct": 309,
+          "accuracy": 0.768657
+        },
+        "na": {
+          "total": 402,
+          "correct": 304,
+          "accuracy": 0.756219
+        },
+        "unmatched_gold1_beginningmirror": {
+          "total": 402,
+          "correct": 306,
+          "accuracy": 0.761194
+        },
+        "unmatched_gold2_beginningmirror": {
+          "total": 402,
+          "correct": 307,
+          "accuracy": 0.763682
+        },
+        "unmatched_random_beginning_seed47": {
+          "total": 402,
+          "correct": 304,
+          "accuracy": 0.756219
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,3 @@
+{"idx": 0, "gold_answer": "Miller County", "model_answer": "Miller County", "correct": true}
+{"idx": 1, "gold_answer": "Paris", "model_answer": "London", "correct": false}
+{"idx": 2, "gold_answer": "Tokyo", "model_answer": "tokyo", "correct": true}

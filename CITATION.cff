@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software or the accompanying analysis, please cite the paper below."
+title: "Failure Modes in Multi-Hop QA: The Weakest Link Effect and the Recognition Bottleneck"
+type: software
+authors:
+  - family-names: Zhang
+    given-names: Meiru
+    affiliation: University of Cambridge
+    email: mz468@cam.ac.uk
+  - family-names: Meng
+    given-names: Zaiqiao
+    affiliation: University of Cambridge
+    email: zm324@cam.ac.uk
+  - family-names: Collier
+    given-names: Nigel
+    affiliation: University of Cambridge
+    email: nhc30@cam.ac.uk
+repository-code: "https://github.com/cambridgeltl/weakest-link-effect"
+license: MIT
+year: 2026
+preferred-citation:
+  type: conference-paper
+  title: "Failure Modes in Multi-Hop QA: The Weakest Link Effect and the Recognition Bottleneck"
+  authors:
+    - family-names: Zhang
+      given-names: Meiru
+    - family-names: Meng
+      given-names: Zaiqiao
+    - family-names: Collier
+      given-names: Nigel
+  year: 2026

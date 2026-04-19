@@ -1,0 +1,614 @@
+{
+  "Llama-3.1-8B-Instruct": {
+    "b": {
+      "matched": {
+        "total": 6230,
+        "correct": 2205,
+        "accuracy": 0.353933
+      },
+      "na": {
+        "total": 6230,
+        "correct": 1755,
+        "accuracy": 0.281701
+      },
+      "unmatchedm": {
+        "total": 6230,
+        "correct": 1580,
+        "accuracy": 0.253612
+      },
+      "unmatchedt": {
+        "total": 6230,
+        "correct": 1486,
+        "accuracy": 0.238523
+      }
+    },
+    "m": {
+      "matched": {
+        "total": 6230,
+        "correct": 2041,
+        "accuracy": 0.327608
+      },
+      "na": {
+        "total": 6230,
+        "correct": 1327,
+        "accuracy": 0.213002
+      },
+      "unmatchedb": {
+        "total": 6230,
+        "correct": 1366,
+        "accuracy": 0.219262
+      },
+      "unmatchedt": {
+        "total": 6230,
+        "correct": 1101,
+        "accuracy": 0.176726
+      }
+    },
+    "t": {
+      "matched": {
+        "total": 6230,
+        "correct": 1985,
+        "accuracy": 0.31862
+      },
+      "na": {
+        "total": 6230,
+        "correct": 1269,
+        "accuracy": 0.203692
+      },
+      "unmatchedb": {
+        "total": 6230,
+        "correct": 1321,
+        "accuracy": 0.212039
+      },
+      "unmatchedm": {
+        "total": 6230,
+        "correct": 1253,
+        "accuracy": 0.201124
+      }
+    }
+  },
+  "Ministral-8B-Instruct": {
+    "b": {
+      "matched": {
+        "total": 6230,
+        "correct": 1959,
+        "accuracy": 0.314446
+      },
+      "na": {
+        "total": 6230,
+        "correct": 1851,
+        "accuracy": 0.297111
+      },
+      "unmatchedm": {
+        "total": 6230,
+        "correct": 1633,
+        "accuracy": 0.262119
+      },
+      "unmatchedt": {
+        "total": 6230,
+        "correct": 1604,
+        "accuracy": 0.257464
+      }
+    },
+    "m": {
+      "matched": {
+        "total": 6230,
+        "correct": 1651,
+        "accuracy": 0.265008
+      },
+      "na": {
+        "total": 6230,
+        "correct": 1163,
+        "accuracy": 0.186677
+      },
+      "unmatchedb": {
+        "total": 6230,
+        "correct": 980,
+        "accuracy": 0.157303
+      },
+      "unmatchedt": {
+        "total": 6230,
+        "correct": 1044,
+        "accuracy": 0.167576
+      }
+    },
+    "t": {
+      "matched": {
+        "total": 6230,
+        "correct": 1425,
+        "accuracy": 0.228732
+      },
+      "na": {
+        "total": 6230,
+        "correct": 932,
+        "accuracy": 0.149599
+      },
+      "unmatchedb": {
+        "total": 6230,
+        "correct": 751,
+        "accuracy": 0.120546
+      },
+      "unmatchedm": {
+        "total": 6230,
+        "correct": 769,
+        "accuracy": 0.123435
+      }
+    }
+  },
+  "Qwen2.5-14B-Instruct": {
+    "b": {
+      "matched": {
+        "total": 6230,
+        "correct": 2538,
+        "accuracy": 0.407384
+      },
+      "na": {
+        "total": 6230,
+        "correct": 2222,
+        "accuracy": 0.356661
+      },
+      "unmatchedm": {
+        "total": 6230,
+        "correct": 1433,
+        "accuracy": 0.230016
+      },
+      "unmatchedt": {
+        "total": 6230,
+        "correct": 1545,
+        "accuracy": 0.247994
+      }
+    },
+    "m": {
+      "matched": {
+        "total": 6230,
+        "correct": 2345,
+        "accuracy": 0.376404
+      },
+      "na": {
+        "total": 6230,
+        "correct": 1754,
+        "accuracy": 0.281541
+      },
+      "unmatchedb": {
+        "total": 6230,
+        "correct": 1477,
+        "accuracy": 0.237079
+      },
+      "unmatchedt": {
+        "total": 6230,
+        "correct": 1337,
+        "accuracy": 0.214607
+      }
+    },
+    "t": {
+      "matched": {
+        "total": 6230,
+        "correct": 2192,
+        "accuracy": 0.351846
+      },
+      "na": {
+        "total": 6230,
+        "correct": 1720,
+        "accuracy": 0.276083
+      },
+      "unmatchedb": {
+        "total": 6230,
+        "correct": 1485,
+        "accuracy": 0.238363
+      },
+      "unmatchedm": {
+        "total": 6230,
+        "correct": 1387,
+        "accuracy": 0.222632
+      }
+    }
+  },
+  "Qwen2.5-32B-Instruct-GPTQ-Int8": {
+    "b": {
+      "matched": {
+        "total": 1800,
+        "correct": 847,
+        "accuracy": 0.470556
+      },
+      "na": {
+        "total": 1800,
+        "correct": 688,
+        "accuracy": 0.382222
+      },
+      "unmatchedm": {
+        "total": 1800,
+        "correct": 383,
+        "accuracy": 0.212778
+      },
+      "unmatchedt": {
+        "total": 1800,
+        "correct": 301,
+        "accuracy": 0.167222
+      }
+    },
+    "m": {
+      "matched": {
+        "total": 1800,
+        "correct": 799,
+        "accuracy": 0.443889
+      },
+      "na": {
+        "total": 1800,
+        "correct": 576,
+        "accuracy": 0.32
+      },
+      "unmatchedb": {
+        "total": 1800,
+        "correct": 497,
+        "accuracy": 0.276111
+      },
+      "unmatchedt": {
+        "total": 1800,
+        "correct": 263,
+        "accuracy": 0.146111
+      }
+    },
+    "t": {
+      "matched": {
+        "total": 1800,
+        "correct": 805,
+        "accuracy": 0.447222
+      },
+      "na": {
+        "total": 1800,
+        "correct": 590,
+        "accuracy": 0.327778
+      },
+      "unmatchedb": {
+        "total": 1800,
+        "correct": 537,
+        "accuracy": 0.298333
+      },
+      "unmatchedm": {
+        "total": 1800,
+        "correct": 497,
+        "accuracy": 0.276111
+      }
+    }
+  },
+  "Qwen2.5-7B-Instruct": {
+    "b": {
+      "matched": {
+        "total": 6230,
+        "correct": 1517,
+        "accuracy": 0.243499
+      },
+      "na": {
+        "total": 6230,
+        "correct": 1065,
+        "accuracy": 0.170947
+      },
+      "unmatchedm": {
+        "total": 6230,
+        "correct": 864,
+        "accuracy": 0.138684
+      },
+      "unmatchedt": {
+        "total": 6230,
+        "correct": 871,
+        "accuracy": 0.139807
+      }
+    },
+    "m": {
+      "matched": {
+        "total": 6230,
+        "correct": 1466,
+        "accuracy": 0.235313
+      },
+      "na": {
+        "total": 6230,
+        "correct": 711,
+        "accuracy": 0.114125
+      },
+      "unmatchedb": {
+        "total": 6230,
+        "correct": 632,
+        "accuracy": 0.101445
+      },
+      "unmatchedt": {
+        "total": 6230,
+        "correct": 610,
+        "accuracy": 0.097913
+      }
+    },
+    "t": {
+      "matched": {
+        "total": 6230,
+        "correct": 1367,
+        "accuracy": 0.219422
+      },
+      "na": {
+        "total": 6230,
+        "correct": 679,
+        "accuracy": 0.108989
+      },
+      "unmatchedb": {
+        "total": 6230,
+        "correct": 614,
+        "accuracy": 0.098555
+      },
+      "unmatchedm": {
+        "total": 6230,
+        "correct": 645,
+        "accuracy": 0.103531
+      }
+    }
+  },
+  "Qwen3-4B-Instruct": {
+    "b": {
+      "matched": {
+        "total": 6230,
+        "correct": 2264,
+        "accuracy": 0.363403
+      },
+      "na": {
+        "total": 6230,
+        "correct": 2001,
+        "accuracy": 0.321188
+      },
+      "unmatchedm": {
+        "total": 6230,
+        "correct": 1197,
+        "accuracy": 0.192135
+      },
+      "unmatchedt": {
+        "total": 6230,
+        "correct": 1161,
+        "accuracy": 0.186356
+      }
+    },
+    "m": {
+      "matched": {
+        "total": 6230,
+        "correct": 2141,
+        "accuracy": 0.34366
+      },
+      "na": {
+        "total": 6230,
+        "correct": 1518,
+        "accuracy": 0.24366
+      },
+      "unmatchedb": {
+        "total": 6230,
+        "correct": 1350,
+        "accuracy": 0.216693
+      },
+      "unmatchedt": {
+        "total": 6230,
+        "correct": 1024,
+        "accuracy": 0.164366
+      }
+    },
+    "t": {
+      "matched": {
+        "total": 6230,
+        "correct": 2158,
+        "accuracy": 0.346388
+      },
+      "na": {
+        "total": 6230,
+        "correct": 1541,
+        "accuracy": 0.247352
+      },
+      "unmatchedb": {
+        "total": 6230,
+        "correct": 1400,
+        "accuracy": 0.224719
+      },
+      "unmatchedm": {
+        "total": 6230,
+        "correct": 1382,
+        "accuracy": 0.22183
+      }
+    }
+  },
+  "Qwen3-4B-Think": {
+    "b": {
+      "matched": {
+        "total": 6230,
+        "correct": 2825,
+        "accuracy": 0.453451
+      },
+      "na": {
+        "total": 6230,
+        "correct": 2686,
+        "accuracy": 0.43114
+      },
+      "unmatchedm": {
+        "total": 6230,
+        "correct": 2707,
+        "accuracy": 0.43451
+      },
+      "unmatchedt": {
+        "total": 6230,
+        "correct": 2692,
+        "accuracy": 0.432103
+      }
+    },
+    "m": {
+      "matched": {
+        "total": 6230,
+        "correct": 2831,
+        "accuracy": 0.454414
+      },
+      "na": {
+        "total": 6230,
+        "correct": 2456,
+        "accuracy": 0.394222
+      },
+      "unmatchedb": {
+        "total": 6230,
+        "correct": 2547,
+        "accuracy": 0.408828
+      },
+      "unmatchedt": {
+        "total": 6230,
+        "correct": 2576,
+        "accuracy": 0.413483
+      }
+    },
+    "t": {
+      "matched": {
+        "total": 6230,
+        "correct": 2896,
+        "accuracy": 0.464848
+      },
+      "na": {
+        "total": 6230,
+        "correct": 2570,
+        "accuracy": 0.41252
+      },
+      "unmatchedb": {
+        "total": 6230,
+        "correct": 2560,
+        "accuracy": 0.410915
+      },
+      "unmatchedm": {
+        "total": 6230,
+        "correct": 2627,
+        "accuracy": 0.421669
+      }
+    }
+  },
+  "Qwen3-8B": {
+    "b": {
+      "matched": {
+        "total": 6230,
+        "correct": 2230,
+        "accuracy": 0.357945
+      },
+      "na": {
+        "total": 6230,
+        "correct": 2044,
+        "accuracy": 0.32809
+      },
+      "unmatchedm": {
+        "total": 6230,
+        "correct": 1581,
+        "accuracy": 0.253772
+      },
+      "unmatchedt": {
+        "total": 6230,
+        "correct": 1542,
+        "accuracy": 0.247512
+      }
+    },
+    "m": {
+      "matched": {
+        "total": 6230,
+        "correct": 2089,
+        "accuracy": 0.335313
+      },
+      "na": {
+        "total": 6230,
+        "correct": 1556,
+        "accuracy": 0.249759
+      },
+      "unmatchedb": {
+        "total": 6230,
+        "correct": 1243,
+        "accuracy": 0.199518
+      },
+      "unmatchedt": {
+        "total": 6230,
+        "correct": 1119,
+        "accuracy": 0.179615
+      }
+    },
+    "t": {
+      "matched": {
+        "total": 6230,
+        "correct": 1996,
+        "accuracy": 0.320385
+      },
+      "na": {
+        "total": 6230,
+        "correct": 1478,
+        "accuracy": 0.237239
+      },
+      "unmatchedb": {
+        "total": 6230,
+        "correct": 1228,
+        "accuracy": 0.197111
+      },
+      "unmatchedm": {
+        "total": 6230,
+        "correct": 1116,
+        "accuracy": 0.179133
+      }
+    }
+  },
+  "Qwen3-8B-Think": {
+    "b": {
+      "matched": {
+        "total": 6230,
+        "correct": 2867,
+        "accuracy": 0.460193
+      },
+      "na": {
+        "total": 6230,
+        "correct": 2707,
+        "accuracy": 0.43451
+      },
+      "unmatchedm": {
+        "total": 6230,
+        "correct": 2661,
+        "accuracy": 0.427127
+      },
+      "unmatchedt": {
+        "total": 6230,
+        "correct": 2681,
+        "accuracy": 0.430337
+      }
+    },
+    "m": {
+      "matched": {
+        "total": 6230,
+        "correct": 2824,
+        "accuracy": 0.453291
+      },
+      "na": {
+        "total": 6230,
+        "correct": 2496,
+        "accuracy": 0.400642
+      },
+      "unmatchedb": {
+        "total": 6230,
+        "correct": 2487,
+        "accuracy": 0.399197
+      },
+      "unmatchedt": {
+        "total": 6230,
+        "correct": 2482,
+        "accuracy": 0.398395
+      }
+    },
+    "t": {
+      "matched": {
+        "total": 6230,
+        "correct": 2759,
+        "accuracy": 0.442857
+      },
+      "na": {
+        "total": 6230,
+        "correct": 2458,
+        "accuracy": 0.394543
+      },
+      "unmatchedb": {
+        "total": 6230,
+        "correct": 2374,
+        "accuracy": 0.381059
+      },
+      "unmatchedm": {
+        "total": 6230,
+        "correct": 2383,
+        "accuracy": 0.382504
+      }
+    }
+  }
+}

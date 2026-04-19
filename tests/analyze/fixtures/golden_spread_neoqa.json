@@ -1,0 +1,546 @@
+{
+  "Llama-3.1-8B-Instruct": {
+    "b": {
+      "matched": {
+        "total": 2010,
+        "correct": 1217,
+        "accuracy": 0.605473
+      },
+      "na": {
+        "total": 2010,
+        "correct": 1158,
+        "accuracy": 0.576119
+      },
+      "unmatchedm": {
+        "total": 2010,
+        "correct": 1216,
+        "accuracy": 0.604975
+      },
+      "unmatchedt": {
+        "total": 2010,
+        "correct": 1224,
+        "accuracy": 0.608955
+      }
+    },
+    "m": {
+      "matched": {
+        "total": 2010,
+        "correct": 1196,
+        "accuracy": 0.595025
+      },
+      "na": {
+        "total": 2010,
+        "correct": 1110,
+        "accuracy": 0.552239
+      },
+      "unmatchedb": {
+        "total": 2010,
+        "correct": 1178,
+        "accuracy": 0.58607
+      },
+      "unmatchedt": {
+        "total": 2010,
+        "correct": 1179,
+        "accuracy": 0.586567
+      }
+    },
+    "t": {
+      "matched": {
+        "total": 2010,
+        "correct": 1228,
+        "accuracy": 0.610945
+      },
+      "na": {
+        "total": 2010,
+        "correct": 1180,
+        "accuracy": 0.587065
+      },
+      "unmatchedb": {
+        "total": 2010,
+        "correct": 1226,
+        "accuracy": 0.60995
+      },
+      "unmatchedm": {
+        "total": 2010,
+        "correct": 1233,
+        "accuracy": 0.613433
+      }
+    }
+  },
+  "Ministral-8B-Instruct": {
+    "b": {
+      "matched": {
+        "total": 2010,
+        "correct": 1196,
+        "accuracy": 0.595025
+      },
+      "na": {
+        "total": 2010,
+        "correct": 1068,
+        "accuracy": 0.531343
+      },
+      "unmatchedm": {
+        "total": 2010,
+        "correct": 1178,
+        "accuracy": 0.58607
+      },
+      "unmatchedt": {
+        "total": 2010,
+        "correct": 1201,
+        "accuracy": 0.597512
+      }
+    },
+    "m": {
+      "matched": {
+        "total": 2010,
+        "correct": 1177,
+        "accuracy": 0.585572
+      },
+      "na": {
+        "total": 2010,
+        "correct": 1114,
+        "accuracy": 0.554229
+      },
+      "unmatchedb": {
+        "total": 2010,
+        "correct": 1179,
+        "accuracy": 0.586567
+      },
+      "unmatchedt": {
+        "total": 2010,
+        "correct": 1191,
+        "accuracy": 0.592537
+      }
+    },
+    "t": {
+      "matched": {
+        "total": 2010,
+        "correct": 1214,
+        "accuracy": 0.60398
+      },
+      "na": {
+        "total": 2010,
+        "correct": 1130,
+        "accuracy": 0.562189
+      },
+      "unmatchedb": {
+        "total": 2010,
+        "correct": 1199,
+        "accuracy": 0.596517
+      },
+      "unmatchedm": {
+        "total": 2010,
+        "correct": 1205,
+        "accuracy": 0.599502
+      }
+    }
+  },
+  "Qwen2.5-14B-Instruct": {
+    "b": {
+      "matched": {
+        "total": 2010,
+        "correct": 1399,
+        "accuracy": 0.69602
+      },
+      "na": {
+        "total": 2010,
+        "correct": 1314,
+        "accuracy": 0.653731
+      },
+      "unmatchedm": {
+        "total": 2010,
+        "correct": 1319,
+        "accuracy": 0.656219
+      },
+      "unmatchedt": {
+        "total": 2010,
+        "correct": 1330,
+        "accuracy": 0.661692
+      }
+    },
+    "m": {
+      "matched": {
+        "total": 2010,
+        "correct": 1335,
+        "accuracy": 0.664179
+      },
+      "na": {
+        "total": 2010,
+        "correct": 1268,
+        "accuracy": 0.630846
+      },
+      "unmatchedb": {
+        "total": 2010,
+        "correct": 1326,
+        "accuracy": 0.659701
+      },
+      "unmatchedt": {
+        "total": 2010,
+        "correct": 1329,
+        "accuracy": 0.661194
+      }
+    },
+    "t": {
+      "matched": {
+        "total": 2010,
+        "correct": 1325,
+        "accuracy": 0.659204
+      },
+      "na": {
+        "total": 2010,
+        "correct": 1302,
+        "accuracy": 0.647761
+      },
+      "unmatchedb": {
+        "total": 2010,
+        "correct": 1305,
+        "accuracy": 0.649254
+      },
+      "unmatchedm": {
+        "total": 2010,
+        "correct": 1323,
+        "accuracy": 0.658209
+      }
+    }
+  },
+  "Qwen2.5-7B-Instruct": {
+    "b": {
+      "matched": {
+        "total": 2010,
+        "correct": 1113,
+        "accuracy": 0.553731
+      },
+      "na": {
+        "total": 2010,
+        "correct": 1033,
+        "accuracy": 0.51393
+      },
+      "unmatchedm": {
+        "total": 2010,
+        "correct": 1016,
+        "accuracy": 0.505473
+      },
+      "unmatchedt": {
+        "total": 2010,
+        "correct": 1065,
+        "accuracy": 0.529851
+      }
+    },
+    "m": {
+      "matched": {
+        "total": 2010,
+        "correct": 1035,
+        "accuracy": 0.514925
+      },
+      "na": {
+        "total": 2010,
+        "correct": 1026,
+        "accuracy": 0.510448
+      },
+      "unmatchedb": {
+        "total": 2010,
+        "correct": 1079,
+        "accuracy": 0.536816
+      },
+      "unmatchedt": {
+        "total": 2010,
+        "correct": 1043,
+        "accuracy": 0.518905
+      }
+    },
+    "t": {
+      "matched": {
+        "total": 2010,
+        "correct": 1105,
+        "accuracy": 0.549751
+      },
+      "na": {
+        "total": 2010,
+        "correct": 1069,
+        "accuracy": 0.531841
+      },
+      "unmatchedb": {
+        "total": 2010,
+        "correct": 1126,
+        "accuracy": 0.560199
+      },
+      "unmatchedm": {
+        "total": 2010,
+        "correct": 1116,
+        "accuracy": 0.555224
+      }
+    }
+  },
+  "Qwen3-4B-Instruct": {
+    "b": {
+      "matched": {
+        "total": 2010,
+        "correct": 1268,
+        "accuracy": 0.630846
+      },
+      "na": {
+        "total": 2010,
+        "correct": 1228,
+        "accuracy": 0.610945
+      },
+      "unmatchedm": {
+        "total": 2010,
+        "correct": 1240,
+        "accuracy": 0.616915
+      },
+      "unmatchedt": {
+        "total": 2010,
+        "correct": 1240,
+        "accuracy": 0.616915
+      }
+    },
+    "m": {
+      "matched": {
+        "total": 2010,
+        "correct": 1242,
+        "accuracy": 0.61791
+      },
+      "na": {
+        "total": 2010,
+        "correct": 1218,
+        "accuracy": 0.60597
+      },
+      "unmatchedb": {
+        "total": 2010,
+        "correct": 1251,
+        "accuracy": 0.622388
+      },
+      "unmatchedt": {
+        "total": 2010,
+        "correct": 1242,
+        "accuracy": 0.61791
+      }
+    },
+    "t": {
+      "matched": {
+        "total": 2010,
+        "correct": 1261,
+        "accuracy": 0.627363
+      },
+      "na": {
+        "total": 2010,
+        "correct": 1232,
+        "accuracy": 0.612935
+      },
+      "unmatchedb": {
+        "total": 2010,
+        "correct": 1257,
+        "accuracy": 0.625373
+      },
+      "unmatchedm": {
+        "total": 2010,
+        "correct": 1249,
+        "accuracy": 0.621393
+      }
+    }
+  },
+  "Qwen3-4B-Think": {
+    "b": {
+      "matched": {
+        "total": 2010,
+        "correct": 1558,
+        "accuracy": 0.775124
+      },
+      "na": {
+        "total": 2010,
+        "correct": 1521,
+        "accuracy": 0.756716
+      },
+      "unmatchedm": {
+        "total": 2010,
+        "correct": 1481,
+        "accuracy": 0.736816
+      },
+      "unmatchedt": {
+        "total": 2010,
+        "correct": 1512,
+        "accuracy": 0.752239
+      }
+    },
+    "m": {
+      "matched": {
+        "total": 2010,
+        "correct": 1504,
+        "accuracy": 0.748259
+      },
+      "na": {
+        "total": 2010,
+        "correct": 1496,
+        "accuracy": 0.744279
+      },
+      "unmatchedb": {
+        "total": 2010,
+        "correct": 1498,
+        "accuracy": 0.745274
+      },
+      "unmatchedt": {
+        "total": 2010,
+        "correct": 1496,
+        "accuracy": 0.744279
+      }
+    },
+    "t": {
+      "matched": {
+        "total": 2010,
+        "correct": 1518,
+        "accuracy": 0.755224
+      },
+      "na": {
+        "total": 2010,
+        "correct": 1525,
+        "accuracy": 0.758706
+      },
+      "unmatchedb": {
+        "total": 2010,
+        "correct": 1521,
+        "accuracy": 0.756716
+      },
+      "unmatchedm": {
+        "total": 2010,
+        "correct": 1525,
+        "accuracy": 0.758706
+      }
+    }
+  },
+  "Qwen3-8B": {
+    "b": {
+      "matched": {
+        "total": 2010,
+        "correct": 1439,
+        "accuracy": 0.71592
+      },
+      "na": {
+        "total": 2010,
+        "correct": 1403,
+        "accuracy": 0.69801
+      },
+      "unmatchedm": {
+        "total": 2010,
+        "correct": 1404,
+        "accuracy": 0.698507
+      },
+      "unmatchedt": {
+        "total": 2010,
+        "correct": 1415,
+        "accuracy": 0.70398
+      }
+    },
+    "m": {
+      "matched": {
+        "total": 2010,
+        "correct": 1365,
+        "accuracy": 0.679104
+      },
+      "na": {
+        "total": 2010,
+        "correct": 1342,
+        "accuracy": 0.667662
+      },
+      "unmatchedb": {
+        "total": 2010,
+        "correct": 1365,
+        "accuracy": 0.679104
+      },
+      "unmatchedt": {
+        "total": 2010,
+        "correct": 1328,
+        "accuracy": 0.660697
+      }
+    },
+    "t": {
+      "matched": {
+        "total": 2010,
+        "correct": 1362,
+        "accuracy": 0.677612
+      },
+      "na": {
+        "total": 2010,
+        "correct": 1346,
+        "accuracy": 0.669652
+      },
+      "unmatchedb": {
+        "total": 2010,
+        "correct": 1373,
+        "accuracy": 0.683085
+      },
+      "unmatchedm": {
+        "total": 2010,
+        "correct": 1369,
+        "accuracy": 0.681095
+      }
+    }
+  },
+  "Qwen3-8B-Think": {
+    "b": {
+      "matched": {
+        "total": 2010,
+        "correct": 1603,
+        "accuracy": 0.797512
+      },
+      "na": {
+        "total": 2010,
+        "correct": 1545,
+        "accuracy": 0.768657
+      },
+      "unmatchedm": {
+        "total": 2010,
+        "correct": 1564,
+        "accuracy": 0.778109
+      },
+      "unmatchedt": {
+        "total": 2010,
+        "correct": 1592,
+        "accuracy": 0.79204
+      }
+    },
+    "m": {
+      "matched": {
+        "total": 2010,
+        "correct": 1581,
+        "accuracy": 0.786567
+      },
+      "na": {
+        "total": 2010,
+        "correct": 1532,
+        "accuracy": 0.762189
+      },
+      "unmatchedb": {
+        "total": 2010,
+        "correct": 1531,
+        "accuracy": 0.761692
+      },
+      "unmatchedt": {
+        "total": 2010,
+        "correct": 1548,
+        "accuracy": 0.770149
+      }
+    },
+    "t": {
+      "matched": {
+        "total": 2010,
+        "correct": 1536,
+        "accuracy": 0.764179
+      },
+      "na": {
+        "total": 2010,
+        "correct": 1517,
+        "accuracy": 0.754726
+      },
+      "unmatchedb": {
+        "total": 2010,
+        "correct": 1522,
+        "accuracy": 0.757214
+      },
+      "unmatchedm": {
+        "total": 2010,
+        "correct": 1555,
+        "accuracy": 0.773632
+      }
+    }
+  }
+}

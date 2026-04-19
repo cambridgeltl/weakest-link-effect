@@ -1,0 +1,2 @@
+{"idx": 0, "gold_answer_idx": 1, "predicted_answer_idx": null, "correct": false, "model_response": "I think the answer is\nAnswer: 2", "options": ["A", "B", "C"], "extracted_answer": null}
+{"idx": 1, "gold_answer_idx": 0, "predicted_answer_idx": null, "correct": false, "model_response": "No clear answer", "options": ["A", "B", "C"], "extracted_answer": null}

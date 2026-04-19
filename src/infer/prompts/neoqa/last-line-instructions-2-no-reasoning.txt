@@ -1,0 +1,17 @@
+You will receive news articles, a question, a date on which the question is asked, and answer options.
+Your task is to choose the correct answer based on the articles.
+
+News Articles:
+{{NEWS_ARTICLES}}
+
+Question: {{QUESTION}}
+
+Date of Question: {{DATE}}
+
+Answer options:
+{{ANSWERS}}
+
+**Important:** Do NOT provide any reasoning, explanation, analysis, or step-by-step thinking. Only provide the answer.
+
+In the final line of your response, provide the number of the correct answer option using the format: "Answer: [answer number]" (for example, "Answer: 1").
+

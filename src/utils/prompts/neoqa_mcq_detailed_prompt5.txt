@@ -1,0 +1,20 @@
+Given the following news articles, the question, and the answer options, answer the question.
+If the question cannot be answered with certainty based on the news articles, select the answer option "Unanswerable".
+
+News Articles:
+{news_articles}
+
+Question: {question}
+
+Answer options:
+{answer_options}
+
+Instructions:
+1. Carefully analyze each news article for relevant information
+2. Verify that the information is complete and sufficient to answer the question
+3. Check the temporal ordering of events if relevant
+4. Verify each detail step by step before concluding
+5. Write out your reasoning process clearly
+
+Select the answer option that correctly answers the question. If the question cannot be answered with certainty based on the news articles, choose "Unanswerable" (if it is one of the options). In the final line of your response, provide the number of the correct answer option using the format: "Answer: [answer number]" (for example, "Answer: 1").
+

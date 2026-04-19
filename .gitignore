@@ -1,0 +1,46 @@
+dataset/*
+
+# currently containes the repositories of the ECQA datasets and their corresponding Baseline Methods
+baseline/*
+
+results*/*
+
+archive/*
+
+# Python bytecode
+*.pyc
+__pycache__/
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment and secrets
+.env
+
+# IDE settings
+.vscode/*
+.idea/
+
+# OS files
+.DS_Store
+
+# Python packaging
+*.egg-info/
+
+# logs and temporary files
+logs/
+wandb/*
+*.log
+tmp/*
+nohup.out
+*.tar.gz
+
+# Claude Code
+.claude/
+
+# Git worktrees
+.worktrees/
+
+# paper latex
+latex/*

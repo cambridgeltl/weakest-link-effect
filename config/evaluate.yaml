@@ -1,0 +1,103 @@
+models:
+  - Llama-3.1-8B-Instruct
+  - Ministral-8B-Instruct
+  - Qwen2.5-7B-Instruct
+  - Qwen2.5-14B-Instruct
+  - Qwen3-8B
+  - Qwen3-8B-Think
+
+datasets:
+  neoqa:
+    type: multiple_choice
+    experiments: [spread, cross, gold_only, no_doc_ablation]
+    path_template: "results/neoqa/same_timeline/{experiment}/{model}"
+    buckets: [beginning, midsection, tail]
+    analysis:
+      y_label: "Accuracy (%)"
+      experiments: [spread, cross]
+
+  neoqa_random:
+    type: multiple_choice
+    experiments: [spread, cross]
+    path_template: "results/neoqa/random_timeline/{experiment}/{model}"
+    buckets: [beginning, midsection, tail]
+    models:
+      - Ministral-8B-Instruct
+      - Qwen2.5-7B-Instruct
+    analysis:
+      y_label: "Accuracy (%)"
+      experiments: [spread, cross]
+
+  musique:
+    type: open_ended
+    experiments: [spread, cross, gold_only, no_doc_ablation]
+    path_template: "results/musique/2hop/{experiment}/{model}"
+    buckets: [beginning, midsection, tail]
+    analysis:
+      y_label: "Exact Match (%)"
+      experiments: [spread, cross]
+
+  musique_multihop:
+    type: open_ended
+    experiments: [placement/3hop, placement/4hop, gold_only/3hop, gold_only/4hop, no_doc_ablation/3hop, no_doc_ablation/4hop]
+    path_template: "results/musique/multihop/{experiment}/{model}"
+    models:
+      - Llama-3.1-8B-Instruct
+      - Ministral-8B-Instruct
+      - Qwen2.5-7B-Instruct
+      - Qwen2.5-14B-Instruct
+      - Qwen3-8B
+    analysis:
+      y_label: "Exact Match (%)"
+      experiments: [placement/3hop, placement/4hop]
+
+  2wiki_composition:
+    type: open_ended
+    experiments: [spread, cross]
+    path_template: "results/2wiki/composition/{experiment}/{model}"
+    buckets: [beginning, midsection, tail]
+    models:
+      - Llama-3.1-8B-Instruct
+      - Ministral-8B-Instruct
+      - Qwen2.5-7B-Instruct
+      - Qwen2.5-14B-Instruct
+      - Qwen3-8B
+      - Qwen3-4B-Instruct
+    analysis:
+      y_label: "Exact Match (%)"
+      experiments: [spread, cross]
+
+  2wiki_inference:
+    type: open_ended
+    experiments: [spread, cross]
+    path_template: "results/2wiki/inference/{experiment}/{model}"
+    buckets: [beginning, midsection, tail]
+    models:
+      - Llama-3.1-8B-Instruct
+      - Ministral-8B-Instruct
+      - Qwen2.5-7B-Instruct
+      - Qwen2.5-14B-Instruct
+      - Qwen3-8B
+    analysis:
+      y_label: "Exact Match (%)"
+      experiments: [spread, cross]
+
+  2wiki_comparison:
+    type: open_ended
+    experiments: [spread, cross]
+    path_template: "results/2wiki/comparison/{experiment}/{model}"
+    buckets: [beginning, midsection, tail]
+    models:
+      - Llama-3.1-8B-Instruct
+      - Ministral-8B-Instruct
+      - Qwen2.5-7B-Instruct
+      - Qwen2.5-14B-Instruct
+      - Qwen3-8B
+    analysis:
+      y_label: "Exact Match (%)"
+      experiments: [spread, cross]
+
+analysis:
+  stats_dir: "results_analysis/stats"
+  plots_dir: "results_analysis/plots_new/{dataset}"
+  tables_dir: "results_analysis/tables"

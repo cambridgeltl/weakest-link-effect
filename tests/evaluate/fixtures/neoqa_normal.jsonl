@@ -1,0 +1,4 @@
+{"idx": 0, "gold_answer_idx": 1, "predicted_answer_idx": 1, "correct": true, "model_response": "Answer: 2", "options": ["A", "B", "C"], "extracted_answer": "2"}
+{"idx": 1, "gold_answer_idx": 0, "predicted_answer_idx": 2, "correct": false, "model_response": "Answer: 3", "options": ["A", "B", "C"], "extracted_answer": "3"}
+{"idx": 2, "gold_answer_idx": 2, "predicted_answer_idx": 2, "correct": true, "model_response": "Answer: 3", "options": ["A", "B", "C"], "extracted_answer": "3"}
+{"idx": 3, "gold_answer_idx": 0, "predicted_answer_idx": 1, "correct": false, "model_response": "Answer: 2", "options": ["A", "B", "C"], "extracted_answer": "2"}
