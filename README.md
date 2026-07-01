@@ -5,7 +5,7 @@ Official code and analysis for the ACL 2026 paper:
 > **Failure Modes in Multi-Hop QA: The Weakest Link Effect and the Recognition Bottleneck**
 > Meiru Zhang, Zaiqiao Meng, Nigel Collier (University of Cambridge).
 
-[📄 Paper (arXiv)](https://arxiv.org/abs/2601.12499) · [📦 Preprocessed data (Release v1.0.0)](https://github.com/cambridgeltl/weakest-link-effect/releases/tag/v1.0.0)
+[📄 Paper (arXiv)](https://arxiv.org/abs/2601.12499) · [📦 Preprocessed data (Release v1.0.0)](https://github.com/cambridgeltl/weakest-link-effect/releases/tag/v1.0.0) [📦 Results (LLM responses)](https://drive.google.com/file/d/1f-kEFEgw9lb9Z-sdYaARtbt1d6nh4IKX/view?usp=drive_link)
 
 ## TL;DR
 
